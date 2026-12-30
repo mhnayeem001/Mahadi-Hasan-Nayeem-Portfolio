@@ -1,134 +1,141 @@
 import { motion } from "framer-motion";
 import {
-  Code,
+  BarChart3,
   Database,
-  BarChart,
-  Brain,
-  Globe2,
-  LayoutGrid,
+  BrainCircuit,
+  Code2,
 } from "lucide-react";
-import { skillIconMap } from "../icon"; // Make sure this is correctly linked
 
 const skillCategories = [
   {
-    title: "Programming",
-    icon: Code,
-    color: "from-indigo-500 to-purple-500",
-    skills: ["Python", "R"],
-  },
-  {
-    title: "Data Analysis & Visualization",
-    icon: BarChart,
-    color: "from-yellow-400 to-orange-500",
-    skills: ["Excel", "Power BI"],
-  },
-  {
-    title: "Machine Learning & Deep Learning",
-    icon: Brain,
-    color: "from-pink-500 to-red-500",
+    title: "BI & Visualization",
+    subtitle: "Executive intelligence, KPI architecture & geospatial reporting",
+    icon: BarChart3,
+    accent: "from-blue-600 to-indigo-600",
+    pillStyle: "bg-blue-50 text-blue-800 border-blue-100",
     skills: [
-      "Pandas",
-      "NumPy",
-      "Scikit-learn",
-      "TensorFlow",
-      "Keras",
-      "PyTorch",
-      "OpenCV",
+      "Power BI (DAX, Power Query, Data Modeling)",
+      "Microsoft Excel (Advanced)",
+      "Google Sheets",
+      "Executive Dashboards",
+      "KPI Design",
+      "Geospatial / Map-Based Analytics",
+      "Stakeholder Management",
     ],
   },
   {
-    title: "Databases",
+    title: "Data, Databases & ETL",
+    subtitle: "Automated pipelines, relational databases & statistical programming",
     icon: Database,
-    color: "from-green-500 to-emerald-500",
-    skills: ["SQL", "MySQL"],
+    accent: "from-emerald-600 to-teal-600",
+    pillStyle: "bg-emerald-50 text-emerald-800 border-emerald-100",
+    skills: [
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "ETL Pipelines",
+      "Data Cleaning",
+      "Python (Pandas, NumPy, Automation)",
+      "R (Statistical Analysis, ggplot2)",
+    ],
   },
   {
-    title: "Web Development",
-    icon: Globe2,
-    color: "from-blue-500 to-cyan-500",
-    skills: ["HTML", "CSS", "JavaScript", "PHP", "AJAX"],
+    title: "Analytics & Modeling",
+    subtitle: "Predictive modeling, commercial forecasting & applied statistics",
+    icon: BrainCircuit,
+    accent: "from-purple-600 to-indigo-600",
+    pillStyle: "bg-purple-50 text-purple-800 border-purple-100",
+    skills: [
+      "Sales & Target Forecasting",
+      "Regression Analysis",
+      "Cohort Analysis",
+      "Churn Modeling",
+      "Applied Statistics",
+      "Machine Learning (Scikit-learn)",
+    ],
   },
   {
-    title: "Tools & Libraries",
-    icon: LayoutGrid,
-    color: "from-rose-400 to-pink-500",
-    skills: ["VS Code", "Git", "Jupyter Notebook", "Anaconda"],
+    title: "Web Dashboards & Tools",
+    subtitle: "Custom interactive web analytics & modern engineering workflow",
+    icon: Code2,
+    accent: "from-slate-700 to-slate-900",
+    pillStyle: "bg-slate-100 text-slate-800 border-slate-200",
+    skills: [
+      "HTML & CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Git / GitHub",
+      "Jupyter Notebook",
+      "VS Code",
+      "Supabase",
+      "Firebase",
+    ],
   },
 ];
-
-const containerVariants = {
-  hidden: {},
-  visible: {
-    transition: {
-      staggerChildren: 0.15,
-    },
-  },
-};
-
-const cardVariants = {
-  hidden: { opacity: 0, y: 40 },
-  visible: { opacity: 1, y: 0 },
-};
 
 const Skills = () => {
   return (
     <section
       id="skills"
-      className="py-24 bg-gradient-to-b from-white to-slate-100 dark:from-slate-900 dark:to-slate-950 transition-colors duration-500"
+      className="py-24 bg-slate-50 border-t border-slate-100"
     >
-      <div className="max-w-6xl mx-auto px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-4 tracking-tight">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-blue-100/70 text-blue-700 text-xs font-semibold uppercase tracking-wider mb-3">
+            Core Competencies
+          </span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
             Technical Skills
           </h2>
-          <p className="text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
-            A hands-on developer with a deep focus on data, AI, and web technologies.
-            Always evolving with the tools of tomorrow.
+          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
+            A full-stack analytics toolkit spanning enterprise BI, automated ETL pipelines, statistical modeling, and custom web dashboards.
           </p>
         </div>
 
-        <motion.div
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10"
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.2 }}
-        >
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {skillCategories.map((category, index) => {
             const Icon = category.icon;
             return (
               <motion.div
-                key={index}
-                className="group p-6 rounded-2xl shadow-md border border-slate-200 dark:border-slate-700 backdrop-blur-md bg-white/70 dark:bg-slate-800/60 hover:shadow-xl transition-all duration-300 relative overflow-hidden"
-                variants={cardVariants}
+                key={category.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: 0.45, delay: index * 0.08 }}
+                className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-sm hover:shadow-lg hover:border-blue-200 transition-all"
               >
-                <div
-                  className={`absolute -top-5 -right-5 w-40 h-40 bg-gradient-to-br ${category.color} opacity-10 group-hover:opacity-20 rounded-full blur-2xl transition-opacity duration-300 z-0`}
-                />
-                <div className="relative z-10 flex items-center mb-5">
+                <div className="flex items-start gap-4 mb-5">
                   <div
-                    className={`p-3 rounded-xl bg-gradient-to-tr ${category.color} text-white mr-4`}
+                    className={`p-3 rounded-xl bg-gradient-to-br ${category.accent} text-white shadow-sm shrink-0`}
                   >
                     <Icon className="h-6 w-6" />
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-900 dark:text-white">
-                    {category.title}
-                  </h3>
+                  <div>
+                    <h3 className="text-xl font-bold text-slate-900">
+                      {category.title}
+                    </h3>
+                    <p className="text-sm text-slate-500 mt-0.5">
+                      {category.subtitle}
+                    </p>
+                  </div>
                 </div>
-                <ul className="relative z-10 text-slate-700 dark:text-slate-300 space-y-2 text-[15px]">
-                  {category.skills.map((skill, skillIdx) => (
-                    <li key={skillIdx} className="flex items-center gap-2">
-                      {skillIconMap[skill] ?? (
-                        <span className="h-5 w-5 inline-block bg-gray-300 dark:bg-slate-600 rounded" />
-                      )}
-                      <span>{skill}</span>
-                    </li>
+
+                <div className="flex flex-wrap gap-2">
+                  {category.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className={`px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border ${category.pillStyle}`}
+                    >
+                      {skill}
+                    </span>
                   ))}
-                </ul>
+                </div>
               </motion.div>
             );
           })}
-        </motion.div>
+        </div>
       </div>
     </section>
   );

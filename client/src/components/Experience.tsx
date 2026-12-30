@@ -1,338 +1,137 @@
-import { Briefcase, Calendar, Award, Rocket, BrainCircuit, Sparkles } from "lucide-react";
+import { Briefcase, Calendar, MapPin, CheckCircle2 } from "lucide-react";
 import { motion } from "framer-motion";
-import { useEffect, useState } from "react";
+
+const experiences = [
+  {
+    role: "Executive, Analytics & Insights",
+    company: "Sokrio Technologies Ltd.",
+    logo: "/logos/sokrio.jpeg",
+    period: "Nov 2025 – Present",
+    location: "Dhaka, Bangladesh",
+    badge: "Current Role",
+    stack: ["Power BI", "SQL", "Python", "Excel", "Google Sheets", "React", "Next.js", "Geospatial Analytics"],
+    highlights: [
+      "Built and maintained 50+ automated live dashboards serving 53+ enterprise clients, selecting the right stack—Power BI, SQL, Excel, Google Sheets, Python, or custom web dashboards (HTML, JavaScript, React, Next.js)—based on client needs.",
+      "Analyzed nationwide retail-chain datasets spanning 1.8M+ outlets and 500M+ records to uncover territory gaps, regional distribution coverage, and growth opportunities across Bangladesh using map-based geospatial analytics.",
+      "Automated recurring ETL, data cleaning, and reporting pipelines, compressing multi-day and repetitive 20-minute manual client tasks down to minutes while improving data reliability.",
+      "Delivered sales and target forecasting, regression analyses, and cohort studies to support executive intelligence and data-driven commercial planning.",
+      "Led end-to-end stakeholder management directly with leading FMCG and industrial enterprises, translating business requirements into actionable insights and strategic reviews.",
+      "Conducted cross-industry data analysis and contributed to thought leadership by translating market trends, retailer behavior, and churn patterns into executive insights.",
+    ],
+  },
+  {
+    role: "Data Analyst Intern",
+    company: "Techmak Technology",
+    logo: "/logos/techmak.jpeg",
+    period: "Jun 2025 – Oct 2025",
+    location: "Dhaka, Bangladesh",
+    badge: "Internship",
+    stack: ["Power BI", "Excel", "Python", "R", "Financial KPIs"],
+    highlights: [
+      "Developed 5 interactive dashboards monitoring departmental budgets, organizational expenditures, and financial KPIs for leadership review sessions.",
+      "Analyzed spending patterns and cost variances using Power BI, Excel, Python, and R to support expense tracking and budget planning.",
+    ],
+  },
+];
 
 const Experience = () => {
-  const [isVisible, setIsVisible] = useState(false);
-
-  useEffect(() => {
-    setIsVisible(true);
-  }, []);
-
-  // Unified color scheme
-  const colors = {
-    primary: {
-      light: "from-blue-100 to-blue-50",
-      medium: "from-blue-400 to-blue-600",
-      dark: "from-blue-600 to-blue-800",
-      text: "text-blue-600",
-      bg: "bg-blue-600",
-    },
-    secondary: {
-      light: "from-purple-100 to-purple-50",
-      medium: "from-purple-400 to-purple-600",
-      dark: "from-purple-600 to-purple-800",
-      text: "text-purple-600",
-      bg: "bg-purple-600",
-    },
-    accent: {
-      light: "from-emerald-100 to-emerald-50",
-      medium: "from-emerald-400 to-emerald-600",
-      dark: "from-emerald-600 to-emerald-800",
-      text: "text-emerald-600",
-      bg: "bg-emerald-600",
-    }
-  };
-
-  const experiences = [
-    {
-      title: "Data Analyst",
-      company: "Techmak Technology",
-      period: "Jun 2025 - Present",
-      description:
-        "Analyzing datasets to uncover insights, create visual dashboards, and support data-driven decision-making for business solutions.",
-      icon: <BrainCircuit className="h-6 w-6" />,
-      color: `bg-gradient-to-br ${colors.primary.medium}`,
-    },
-    {
-      title: "Managing Director",
-      company: "AIO I.T LTD.",
-      period: "2020 - 2023",
-      description:
-        "Led business operations and managed client relations. Oversaw software development projects and provided strategic direction for the company.",
-      icon: <Rocket className="h-6 w-6" />,
-      color: `bg-gradient-to-br ${colors.secondary.medium}`,
-    },
-    {
-      title: "Junior Financial Analyst",
-      company: "A.A. Engineering & Consultancy Firm",
-      period: "2024 - 2025",
-      description:
-        "Analyzed project expenditures using Power BI and Excel for financial planning. Developed financial models and reports to support business decision-making.",
-      icon: <Briefcase className="h-6 w-6" />,
-      color: `bg-gradient-to-br ${colors.accent.medium}`,
-    },
-    {
-      title: "Course Advisor",
-      company: "AIO I.T LTD.",
-      period: "2021 - 2023",
-      description:
-        "Provided guidance on technical courses and helped students choose appropriate learning paths in data science and programming.",
-      icon: <Sparkles className="h-6 w-6" />,
-      color: `bg-gradient-to-br ${colors.primary.medium}`,
-    },
-  ];
-
-  const achievements = [
-    {
-      title: "Dean's List Honor Award",
-      year: "2023, 2024",
-      description: "Recognized for academic excellence with CGPA 3.78",
-      icon: <Award className="h-5 w-5" />,
-    },
-    {
-      title: "GYA Youth Leadership Award",
-      year: "2020",
-      description: "Earned leadership recognition for community contributions",
-      icon: <Award className="h-5 w-5" />,
-    },
-    {
-      title: "National Science Award",
-      year: "2018",
-      description: "Ranked 5th place in national science competition",
-      icon: <Award className="h-5 w-5" />,
-    },
-  ];
-
-  const certifications = [
-    {
-      title: "Data Analytics Basics for Everyone",
-      issuer: "IBM",
-      url: "https://courses.edx.org/certificates/a49c4830ab9545ea8721455829b5e9a1",
-    },
-    {
-      title: "Analyzing and Visualizing Data with Power BI",
-      issuer: "Davidson College",
-      url: "https://courses.edx.org/certificates/24781793b41e47789ba2ffeabedd07c9",
-    },
-  ];
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-        delayChildren: 0.2,
-      },
-    },
-  };
-
-  const itemVariants = {
-    hidden: { y: 20, opacity: 0 },
-    visible: {
-      y: 0,
-      opacity: 1,
-      transition: {
-        duration: 0.5,
-        ease: "easeOut",
-      },
-    },
-  };
-
   return (
-    <section id="experience" className={`py-20 bg-gradient-to-b ${colors.primary.light}`}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={isVisible ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8 }}
-          className="text-center mb-20"
-        >
-          <h2 className={`text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r ${colors.primary.medium}`}>
-            Experience & Achievements
+    <section id="experience" className="py-24 bg-slate-50 border-t border-slate-100">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-blue-100/70 text-blue-700 text-xs font-semibold uppercase tracking-wider mb-3">
+            Career History
+          </span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+            Work Experience
           </h2>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Professional experience and academic achievements that showcase my journey
+          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
+            Delivering enterprise business intelligence, ETL automation, and strategic analytics across FMCG, retail, and technology sectors.
           </p>
-        </motion.div>
+        </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
-          {/* Experience Section */}
-          <div>
-            <motion.h3
-              initial={{ opacity: 0, x: -20 }}
-              animate={isVisible ? { opacity: 1, x: 0 } : {}}
-              transition={{ delay: 0.3 }}
-              className="text-3xl font-semibold text-slate-900 mb-12 flex items-center"
-            >
-              <span className={`mr-4 p-3 rounded-lg text-white bg-gradient-to-r ${colors.primary.medium}`}>
-                <Briefcase className="h-6 w-6" />
-              </span>
-              <span className={`bg-clip-text text-transparent bg-gradient-to-r ${colors.primary.medium}`}>
-                Professional Timeline
-              </span>
-            </motion.h3>
-
+        <div className="space-y-8">
+          {experiences.map((exp, index) => (
             <motion.div
-              variants={containerVariants}
-              initial="hidden"
-              animate="visible"
-              className="space-y-8"
+              key={exp.company}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              className="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-blue-200 transition-all overflow-hidden"
             >
-              {experiences.map((exp, index) => (
-                <motion.div
-                  key={index}
-                  variants={itemVariants}
-                  whileHover={{ scale: 1.02 }}
-                  className="group relative"
-                >
-                  <div className={`absolute -inset-1 rounded-xl blur opacity-0 group-hover:opacity-100 transition-all duration-300 bg-gradient-to-r ${colors.primary.medium}`}></div>
-                  <div className="relative bg-white p-8 rounded-xl shadow-lg border border-slate-100 hover:shadow-xl transition-all">
-                    <div className="flex items-start">
-                      <div className={`p-4 rounded-xl mr-6 ${exp.color} shadow-md`}>
-                        {exp.icon}
+              <div className="p-6 sm:p-8">
+                {/* Header Row with Company Logo */}
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+                  <div className="flex items-center gap-4">
+                    <div className="w-16 h-16 sm:w-18 sm:h-18 rounded-xl bg-white border border-slate-200 p-2 flex items-center justify-center shrink-0 shadow-sm">
+                      <img
+                        src={exp.logo}
+                        alt={`${exp.company} logo`}
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+                    <div>
+                      <div className="flex flex-wrap items-center gap-2.5 mb-1">
+                        <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
+                          {exp.role}
+                        </h3>
+                        <span
+                          className={`px-2.5 py-0.5 rounded-full text-xs font-semibold ${
+                            exp.badge === "Current Role"
+                              ? "bg-emerald-50 text-emerald-700 border border-emerald-200"
+                              : "bg-slate-100 text-slate-700 border border-slate-200"
+                          }`}
+                        >
+                          {exp.badge}
+                        </span>
                       </div>
-                      <div className="flex-1">
-                        <h4 className="text-2xl font-bold text-slate-900 mb-2">
-                          {exp.title}
-                        </h4>
-                        <div className={`text-lg font-medium mb-3 ${colors.primary.text}`}>
-                          {exp.company}
-                        </div>
-                        <div className="flex items-center text-slate-500 mb-4">
-                          <Calendar className="h-5 w-5 mr-2" />
-                          {exp.period}
-                        </div>
-                        <p className="text-slate-600 leading-relaxed">
-                          {exp.description}
-                        </p>
+                      <div className="flex items-center gap-2 text-base font-semibold text-blue-700">
+                        <Briefcase className="h-4 w-4" />
+                        <span>{exp.company}</span>
                       </div>
                     </div>
                   </div>
-                </motion.div>
-              ))}
-            </motion.div>
-          </div>
 
-          {/* Achievements + Certifications Section */}
-          <div>
-            {/* Honors & Awards */}
-            <motion.h3
-              initial={{ opacity: 0, x: -20 }}
-              animate={isVisible ? { opacity: 1, x: 0 } : {}}
-              transition={{ delay: 0.4 }}
-              className="text-3xl font-semibold text-slate-900 mb-12 flex items-center"
-            >
-              <span className={`mr-4 p-3 rounded-lg text-white bg-gradient-to-r ${colors.secondary.medium}`}>
-                <Award className="h-6 w-6" />
-              </span>
-              <span className={`bg-clip-text text-transparent bg-gradient-to-r ${colors.secondary.medium}`}>
-                Honors & Awards
-              </span>
-            </motion.h3>
-
-            <motion.div
-              variants={containerVariants}
-              initial="hidden"
-              animate="visible"
-              className="space-y-8"
-            >
-              {achievements.map((achievement, index) => (
-                <motion.div
-                  key={index}
-                  variants={itemVariants}
-                  whileHover={{ scale: 1.02 }}
-                  className="group relative"
-                >
-                  <div className={`absolute -inset-1 rounded-xl blur opacity-0 group-hover:opacity-100 transition-all duration-300 bg-gradient-to-r ${colors.secondary.medium}`}></div>
-                  <div className="relative bg-white p-8 rounded-xl shadow-lg border border-slate-100 hover:shadow-xl transition-all">
-                    <div className="flex items-start">
-                      <div className={`p-4 rounded-xl mr-6 bg-gradient-to-br ${colors.secondary.light} shadow-md`}>
-                        <Award className={`h-6 w-6 ${colors.secondary.text}`} />
-                      </div>
-                      <div className="flex-1">
-                        <h4 className="text-2xl font-bold text-slate-900 mb-2">
-                          {achievement.title}
-                        </h4>
-                        <div className={`text-lg font-medium mb-3 ${colors.secondary.text}`}>
-                          {achievement.year}
-                        </div>
-                        <p className="text-slate-600 leading-relaxed">
-                          {achievement.description}
-                        </p>
-                      </div>
-                    </div>
+                  <div className="flex flex-wrap sm:flex-col sm:items-end gap-2 text-sm text-slate-500">
+                    <span className="inline-flex items-center gap-1.5 font-medium text-slate-700 bg-slate-100 px-3 py-1 rounded-lg">
+                      <Calendar className="h-4 w-4 text-blue-600" />
+                      {exp.period}
+                    </span>
+                    <span className="inline-flex items-center gap-1.5">
+                      <MapPin className="h-4 w-4 text-slate-400" />
+                      {exp.location}
+                    </span>
                   </div>
-                </motion.div>
-              ))}
-            </motion.div>
+                </div>
 
-            {/* Certifications */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={isVisible ? { opacity: 1 } : {}}
-              transition={{ delay: 0.6 }}
-              className="mt-20"
-            >
-              <motion.h3
-                initial={{ opacity: 0, x: -20 }}
-                animate={isVisible ? { opacity: 1, x: 0 } : {}}
-                transition={{ delay: 0.5 }}
-                className="text-3xl font-semibold text-slate-900 mb-12 flex items-center"
-              >
-                <span className={`mr-4 p-3 rounded-lg text-white bg-gradient-to-r ${colors.accent.medium}`}>
-                  <Sparkles className="h-6 w-6" />
-                </span>
-                <span className={`bg-clip-text text-transparent bg-gradient-to-r ${colors.accent.medium}`}>
-                  Certifications
-                </span>
-              </motion.h3>
+                {/* Highlights */}
+                <ul className="mt-6 space-y-3">
+                  {exp.highlights.map((item, idx) => (
+                    <li
+                      key={idx}
+                      className="flex items-start gap-3 text-slate-600 leading-relaxed text-sm sm:text-base"
+                    >
+                      <CheckCircle2 className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
 
-              <motion.div
-                variants={containerVariants}
-                initial="hidden"
-                animate="visible"
-                className="space-y-8"
-              >
-                {certifications.map((cert, index) => (
-                  <motion.div
-                    key={index}
-                    variants={itemVariants}
-                    whileHover={{ scale: 1.02 }}
-                    className="group relative"
-                  >
-                    <div className={`absolute -inset-1 rounded-xl blur opacity-0 group-hover:opacity-100 transition-all duration-300 bg-gradient-to-r ${colors.accent.medium}`}></div>
-                    <div className="relative bg-white p-8 rounded-xl shadow-lg border border-slate-100 hover:shadow-xl transition-all">
-                      <div className="flex items-start">
-                        <div className={`p-4 rounded-xl mr-6 bg-gradient-to-br ${colors.accent.light} shadow-md`}>
-                          <Sparkles className={`h-6 w-6 ${colors.accent.text}`} />
-                        </div>
-                        <div className="flex-1">
-                          <h4 className="text-2xl font-bold text-slate-900 mb-2">
-                            {cert.title}
-                          </h4>
-                          <div className={`text-lg font-medium mb-4 ${colors.accent.text}`}>
-                            {cert.issuer}
-                          </div>
-                          <a
-                            href={cert.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center text-blue-600 hover:text-blue-800 transition-colors"
-                          >
-                            <span className="mr-2">View Credential</span>
-                            <svg
-                              xmlns="http://www.w3.org/2000/svg"
-                              className="h-5 w-5"
-                              viewBox="0 0 20 20"
-                              fill="currentColor"
-                            >
-                              <path
-                                fillRule="evenodd"
-                                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z"
-                                clipRule="evenodd"
-                              />
-                            </svg>
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </motion.div>
-                ))}
-              </motion.div>
+                {/* Stack Tags */}
+                <div className="mt-6 pt-5 border-t border-slate-100 flex flex-wrap gap-2">
+                  {exp.stack.map((tech) => (
+                    <span
+                      key={tech}
+                      className="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
             </motion.div>
-          </div>
+          ))}
         </div>
       </div>
     </section>

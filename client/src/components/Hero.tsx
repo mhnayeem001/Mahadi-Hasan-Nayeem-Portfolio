@@ -1,45 +1,18 @@
-import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Download, BarChart2, Database, TrendingUp } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
-import { v4 as uuidv4 } from "uuid";
-
-const BALLOON_COLORS = [
-  "#FF4B5C",
-  "#FF9F1C",
-  "#2EC4B6",
-  "#3A86FF",
-  "#8338EC",
-  "#FF6F91",
-];
-
-const Balloon = ({ left, color, size }: { left: number; color: string; size: number }) => (
-  <motion.div
-    initial={{ y: 0, opacity: 1 }}
-    animate={{ y: -800, opacity: 0 }}
-    transition={{ duration: 6, ease: "easeOut" }}
-    className="absolute bottom-0"
-    style={{ left: `${left}%`, width: size, height: size * 1.3 }}
-  >
-    <svg
-      width={size}
-      height={size * 1.3}
-      viewBox="0 0 100 130"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <ellipse cx="50" cy="50" rx="45" ry="60" fill={color} />
-      <path d="M50 110 C55 115, 45 115, 50 120" stroke={color} strokeWidth="3" fill="none" />
-      <line x1="50" y1="110" x2="50" y2="130" stroke={color} strokeWidth="2" />
-    </svg>
-  </motion.div>
-);
+import {
+  ArrowRight,
+  Download,
+  BarChart3,
+  Building2,
+  MapPin,
+  Database,
+  Linkedin,
+  Github,
+  Mail,
+} from "lucide-react";
+import { motion } from "framer-motion";
 
 const Hero = () => {
-  const [balloons, setBalloons] = useState<
-    { id: string; left: number; color: string; size: number }[]
-  >([]);
-
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
@@ -47,101 +20,206 @@ const Hero = () => {
     }
   };
 
-  const launchBalloons = () => {
-    const newBalloons = Array.from({ length: 12 }).map(() => ({
-      id: uuidv4(),
-      left: Math.random() * 90 + 5,
-      color: BALLOON_COLORS[Math.floor(Math.random() * BALLOON_COLORS.length)],
-      size: 40 + Math.random() * 40,
-    }));
-    setBalloons(newBalloons);
-    setTimeout(() => setBalloons([]), 7000);
-  };
+  const stats = [
+    {
+      icon: <BarChart3 className="h-5 w-5" />,
+      value: "50+",
+      label: "Automated Live Dashboards",
+    },
+    {
+      icon: <Building2 className="h-5 w-5" />,
+      value: "53+",
+      label: "Enterprise Clients Served",
+    },
+    {
+      icon: <Database className="h-5 w-5" />,
+      value: "1.8M+",
+      label: "Outlets & 500M+ Records",
+    },
+  ];
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-50 py-20">
-      {/* Balloon Container */}
-      <div className="pointer-events-none absolute bottom-0 left-0 w-full h-full z-0 overflow-hidden">
-        <AnimatePresence>
-          {balloons.map(({ id, left, color, size }) => (
-            <Balloon key={id} left={left} color={color} size={size} />
-          ))}
-        </AnimatePresence>
-      </div>
+    <section
+      id="home"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-b from-slate-50 via-white to-blue-50/40 pt-24 pb-20"
+    >
+      {/* Subtle architectural background pattern */}
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.35]"
+        style={{
+          backgroundImage:
+            "radial-gradient(#cbd5e1 1px, transparent 1px)",
+          backgroundSize: "28px 28px",
+        }}
+      />
+      <div className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-96 w-[44rem] rounded-full bg-gradient-to-r from-blue-200/40 via-indigo-200/40 to-cyan-200/40 blur-3xl" />
 
-      <div className="relative z-10 max-w-6xl mx-auto px-4 text-center">
-        {/* Circular Profile Picture */}
-        <div className="relative mx-auto mb-8 w-40 h-40 group cursor-pointer" onClick={launchBalloons}>
-          <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full blur-md opacity-75 group-hover:opacity-100 transition-all duration-300"></div>
-          <img 
-             src="https://raw.githubusercontent.com/mhnayeem001/Picture/main/IMG_8484.png"  
-            alt="Mahadi Hasan Nayeem"
-            className="relative rounded-full w-full h-full object-cover border-4 border-white shadow-xl z-10"
-          />
-          <div className="absolute -bottom-2 -right-2 bg-white p-2 rounded-full shadow-lg z-20">
-            <BarChart2 className="h-6 w-6 text-blue-600" />
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        {/* Profile Image (1st image) */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.92 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.5 }}
+          className="relative mx-auto mb-7 w-40 h-40 sm:w-44 sm:h-44"
+        >
+          <div className="absolute -inset-1.5 rounded-full bg-gradient-to-tr from-blue-600 via-indigo-500 to-cyan-400 opacity-80 blur-sm" />
+          <div className="relative w-full h-full rounded-full p-1 bg-white shadow-xl">
+            <img
+              src="/images/profile-hero.jpeg"
+              alt="Md. Mahadi Hasan Nayeem"
+              className="w-full h-full rounded-full object-cover object-top"
+            />
           </div>
-        </div>
+          <div
+            title="Executive, Analytics & Insights"
+            className="absolute bottom-1 right-1 bg-white p-2 rounded-full shadow-lg border border-slate-100"
+          >
+            <BarChart3 className="h-5 w-5 text-blue-600" />
+          </div>
+        </motion.div>
+
+        {/* Current Role Pill */}
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, delay: 0.1 }}
+          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-blue-800 text-xs sm:text-sm font-medium mb-6"
+        >
+          <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+          Executive, Analytics &amp; Insights at Sokrio Technologies Ltd.
+        </motion.div>
 
         {/* Name & Title */}
-        <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-2">
-          Hi, I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Mahadi Hasan Nayeem</span>
-        </h1>
-        <h2 className="text-2xl md:text-3xl text-gray-700 mb-6 font-medium">
-          Data Analyst & BI Developer
-        </h2>
+        <motion.h1
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.15 }}
+          className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-slate-900 mb-4"
+        >
+          Md. Mahadi Hasan{" "}
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600">
+            Nayeem
+          </span>
+        </motion.h1>
 
-        {/* Description with animated underline */}
-        <div className="relative max-w-2xl mx-auto mb-10">
-          <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
-            I transform complex datasets into <span className="relative">
-              <span className="font-medium text-gray-800">actionable insights</span>
-              <span className="absolute bottom-0 left-0 w-full h-1 bg-blue-400/30 -z-10"></span>
-            </span> through advanced analytics and compelling visualizations.
-          </p>
-          <div className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-20 h-1 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full"></div>
-        </div>
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="text-lg sm:text-xl md:text-2xl font-medium text-slate-700 mb-5"
+        >
+          Data Analyst &nbsp;•&nbsp; Business Intelligence &nbsp;•&nbsp; Geospatial &amp; Executive Analytics
+        </motion.p>
 
-        {/* Stats Visualization */}
-        <div className="flex flex-wrap justify-center gap-6 mb-12">
-          {[{
-            icon: <Database className="h-6 w-6" />, value: "100K+", label: "Data Points" },
-            {
-              icon: <TrendingUp className="h-6 w-6 cursor-pointer" onClick={() => scrollToSection("projects")} />, value: "20+", label: "Projects" },
-            {
-              icon: <BarChart2 className="h-6 w-6" />, value: "10+", label: "Dashboards" }
-          ].map((stat, index) => (
-            <div key={index} className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-all">
-              <div className="flex items-center justify-center gap-3">
-                <div className="p-2 bg-blue-100 rounded-full text-blue-600">
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.25 }}
+          className="max-w-3xl mx-auto text-base sm:text-lg text-slate-600 leading-relaxed mb-8"
+        >
+          Building automated live dashboards, Bangladesh map-based geospatial analyses,
+          and executive intelligence solutions for enterprise clients—combining statistical
+          rigor with Power BI, SQL, Python, and modern web analytics.
+        </motion.p>
+
+        {/* Location & Quick Social Links */}
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, delay: 0.3 }}
+          className="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-600 mb-10"
+        >
+          <span className="inline-flex items-center gap-1.5">
+            <MapPin className="h-4 w-4 text-blue-600" />
+            Kuril, Dhaka, Bangladesh
+          </span>
+          <span className="text-slate-300 hidden sm:inline">|</span>
+          <a
+            href="mailto:mhnayem01@gmail.com"
+            className="inline-flex items-center gap-1.5 hover:text-blue-700 transition-colors"
+          >
+            <Mail className="h-4 w-4 text-blue-600" />
+            mhnayem01@gmail.com
+          </a>
+          <span className="text-slate-300 hidden sm:inline">|</span>
+          <a
+            href="https://www.linkedin.com/in/mahadihasannayeem/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 hover:text-blue-700 transition-colors"
+          >
+            <Linkedin className="h-4 w-4 text-blue-600" />
+            LinkedIn
+          </a>
+          <span className="text-slate-300 hidden sm:inline">|</span>
+          <a
+            href="https://github.com/mhnayeem001"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 hover:text-blue-700 transition-colors"
+          >
+            <Github className="h-4 w-4 text-slate-800" />
+            GitHub
+          </a>
+        </motion.div>
+
+        {/* CTA Buttons */}
+        <motion.div
+          initial={{ opacity: 0, y: 14 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, delay: 0.35 }}
+          className="flex flex-col sm:flex-row justify-center gap-4 mb-14"
+        >
+          <Button
+            onClick={() => scrollToSection("contact")}
+            size="lg"
+            className="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-8 h-12 text-base font-semibold shadow-lg shadow-blue-600/20 hover:shadow-xl transition-all rounded-xl"
+          >
+            Let&apos;s Collaborate <ArrowRight className="ml-2 h-4 w-4" />
+          </Button>
+          <a
+            href="/Mahadi-Hasan-Nayeem-CV.pdf"
+            download="Mahadi_Hasan_Nayeem_CV.pdf"
+          >
+            <Button
+              variant="outline"
+              size="lg"
+              className="w-full sm:w-auto border-2 border-slate-300 hover:border-blue-600 bg-white text-slate-800 hover:text-blue-700 px-8 h-12 text-base font-semibold shadow-sm hover:shadow-md transition-all rounded-xl gap-2"
+            >
+              <Download className="h-4 w-4" />
+              Download Updated CV
+            </Button>
+          </a>
+        </motion.div>
+
+        {/* Key Impact Metrics */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.4 }}
+          className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto"
+        >
+          {stats.map((stat, index) => (
+            <div
+              key={index}
+              className="bg-white/90 backdrop-blur-sm p-5 rounded-2xl shadow-sm border border-slate-200/80 hover:border-blue-300 hover:shadow-md transition-all"
+            >
+              <div className="flex items-center justify-center sm:justify-start gap-4">
+                <div className="p-3 bg-blue-50 rounded-xl text-blue-600 border border-blue-100">
                   {stat.icon}
                 </div>
                 <div className="text-left">
-                  <div className="text-2xl font-bold text-gray-900">{stat.value}</div>
-                  <div className="text-sm text-gray-500">{stat.label}</div>
+                  <div className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                    {stat.value}
+                  </div>
+                  <div className="text-xs sm:text-sm font-medium text-slate-500">
+                    {stat.label}
+                  </div>
                 </div>
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Buttons */}
-        <div className="flex flex-col sm:flex-row justify-center gap-4">
-          <Button
-            onClick={() => scrollToSection("contact")}
-            className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-8 py-4 text-lg font-medium shadow-lg hover:shadow-xl transition-all"
-          >
-            Contact Me <ArrowRight className="ml-2 h-5 w-5" />
-          </Button>
-          <Button
-            variant="outline"
-            className="border-2 border-gray-300 hover:border-blue-600 text-gray-700 hover:text-blue-600 px-8 py-4 text-lg font-medium shadow-sm hover:shadow-md transition-all"
-          >
-            <a href="/Mahadi-Hasan-Nayeem-CV.pdf" download className="flex items-center gap-2">
-              Download CV <Download className="h-5 w-5" />
-            </a>
-          </Button>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

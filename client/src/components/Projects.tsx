@@ -1,319 +1,252 @@
-import { Button } from "@/components/ui/button";
-import { ExternalLink, Github, BarChart2, Cpu, BrainCircuit, Database, Code } from "lucide-react";
+import {
+  ExternalLink,
+  Github,
+  BarChart3,
+  Database,
+  Code2,
+  Lock,
+} from "lucide-react";
 import { motion } from "framer-motion";
-import { useEffect, useState } from "react";
+import { useState } from "react";
+
+interface ProjectItem {
+  title: string;
+  year: string;
+  description: string;
+  image: string;
+  tags: string[];
+  category: "Power BI" | "Data Science" | "Web & Analytics";
+  githubUrl?: string;
+  isPrivate?: boolean;
+}
+
+const projects: ProjectItem[] = [
+  {
+    title: "Aarong Retail Visitor-wise Sales Analysis",
+    year: "2025",
+    description:
+      "Designed a retail analytics dashboard examining visitor-wise sales trends, store-level performance, and customer conversion patterns to support merchandising and operational decisions.",
+    image:
+      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
+    tags: ["Power BI", "Power Query", "DAX", "Retail Analytics"],
+    category: "Power BI",
+    githubUrl: "https://github.com/mhnayeem001",
+  },
+  {
+    title: "Sales Performance Dashboard — AdventureWorksDW2022",
+    year: "2025",
+    description:
+      "Built an interactive sales performance dashboard on the AdventureWorks data warehouse to evaluate revenue KPIs, product-category performance, and regional comparisons.",
+    image:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+    tags: ["Power BI", "Star Schema", "DAX", "KPI Tracking"],
+    category: "Power BI",
+    githubUrl:
+      "https://github.com/mhnayeem001/Power-BI-Sales-Dashboard-Project",
+  },
+  {
+    title: "Crime Data Analysis of Bangladesh (2009–2025)",
+    year: "2025",
+    description:
+      "Analyzed multi-year national crime datasets spanning 2009–2025, visualizing regional distributions, historical trends, and category patterns for evidence-based insight.",
+    image:
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    tags: ["Power BI", "Trend Analysis", "Regional Visualization"],
+    category: "Power BI",
+    githubUrl: "https://github.com/mhnayeem001",
+  },
+  {
+    title: "Global Development Indicators — World Bank Data",
+    year: "2025",
+    description:
+      "Evaluated World Bank macroeconomic indicators including GDP, population, and income levels to build global trend dashboards supporting policy and market research.",
+    image:
+      "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
+    tags: ["Power BI", "Macroeconomic Analytics", "DAX"],
+    category: "Power BI",
+    githubUrl:
+      "https://github.com/mhnayeem001/Power-BI-World-Bank-Data-Analysis",
+  },
+  {
+    title: "Stroke Prediction & Correlation Analysis Using R",
+    year: "2024",
+    description:
+      "Conducted statistical modeling, correlation analysis, and hypothesis testing in R to assess stroke risk factors and communicate clinical relationships visually.",
+    image:
+      "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80",
+    tags: ["R", "ggplot2", "ggcorrplot", "Hypothesis Testing"],
+    category: "Data Science",
+    githubUrl: "https://github.com/mhnayeem001/Data-Science",
+  },
+  {
+    title: "BloodBridge-BD — 64-District Donor & Analytics Platform",
+    year: "2026",
+    description:
+      "Engineered a voluntary blood donation and discovery web platform covering all 64 districts of Bangladesh, complete with multi-criteria donor search, verification workflows, and an interactive admin analytics dashboard.",
+    image:
+      "https://images.unsplash.com/photo-1615461066841-6116e61058f4?auto=format&fit=crop&w=800&q=80",
+    tags: ["React", "TypeScript", "Recharts", "Firebase"],
+    category: "Web & Analytics",
+    isPrivate: true,
+  },
+  {
+    title: "Human Atlas (Bangla Edition) — 3D Interactive Explorer",
+    year: "2026",
+    description:
+      "Built an interactive 3D human anatomy explorer featuring 2,234 individually selectable meshes across 15 anatomical systems with Bengali descriptions and smooth web controls.",
+    image:
+      "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=800&q=80",
+    tags: ["React", "TypeScript", "Three.js", "Python"],
+    category: "Web & Analytics",
+    isPrivate: true,
+  },
+];
+
+const categories = ["All", "Power BI", "Data Science", "Web & Analytics"] as const;
 
 const Projects = () => {
-  const [isVisible, setIsVisible] = useState(false);
-  const [activeFilter, setActiveFilter] = useState("All");
+  const [activeFilter, setActiveFilter] = useState<string>("All");
 
-  useEffect(() => {
-    setIsVisible(true);
-  }, []);
+  const filteredProjects =
+    activeFilter === "All"
+      ? projects
+      : projects.filter((p) => p.category === activeFilter);
 
-  // Professional color palette
-  const colors = {
-    primary: {
-      light: "bg-blue-100 text-blue-800",
-      medium: "bg-blue-600 text-white",
-      dark: "bg-blue-800 text-white",
-      text: "text-blue-600",
-      border: "border-blue-200"
-    },
-    secondary: {
-      light: "bg-purple-100 text-purple-800",
-      medium: "bg-purple-600 text-white",
-      dark: "bg-purple-800 text-white",
-      text: "text-purple-600",
-      border: "border-purple-200"
-    },
-    accent: {
-      light: "bg-emerald-100 text-emerald-800",
-      medium: "bg-emerald-600 text-white",
-      dark: "bg-emerald-800 text-white",
-      text: "text-emerald-600",
-      border: "border-emerald-200"
-    },
-    neutral: {
-      light: "bg-gray-100 text-gray-800",
-      medium: "bg-gray-600 text-white",
-      dark: "bg-gray-800 text-white",
-      text: "text-gray-600",
-      border: "border-gray-200"
-    }
-  };
-
-  // Projects data with all 9 projects
-  const projects = [
-    {
-      title: "Power BI World Bank Data Analysis",
-      description: "Analyze global economic and social indicators from World Bank data. Create interactive Power BI dashboards to explore country-level statistics. Include environmental data such as NASA global temperature records.",
-      image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
-      alt: "Power BI World Bank Data Analysis",
-      tags: ["Power BI", "Data Analysis", "Environment"],
-      githubUrl: "https://github.com/mhnayeem001/Power-BI-World-Bank-Data-Analysis",
-      category: "Power BI",
-      icon: <BarChart2 className="h-5 w-5" />
-    },
-    {
-      title: "Sales Performance Dashboard Analysis",
-      description: "Developed a comprehensive Power BI Sales Dashboard using SQL Server and DAX with interactive reports.",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-      alt: "Sales Performance Dashboard",
-      tags: ["Power BI", "Data Analysis", "DAX"],
-      githubUrl: "https://github.com/mhnayeem001/Power-BI-Sales-Dashboard-Project",
-      category: "Power BI",
-      icon: <BarChart2 className="h-5 w-5" />
-    },
-    {
-      title: "US Economic & Demographic Analysis",
-      description: "Interactive Power BI dashboards analyzing U.S. Census and economic datasets across states.",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-      alt: "US Economic Dashboard",
-      tags: ["Power BI", "Data Analysis", "Economics"],
-      githubUrl: "https://github.com/mhnayeem001/Power-BI-Trends-Across-US-States-Data-Analysis-",
-      category: "Power BI",
-      icon: <BarChart2 className="h-5 w-5" />
-    },
-    {
-      title: "Hotel Customer Data Analysis",
-      description: "Power BI dashboards visualizing hotel customer behavior and KPIs with Power Query transformations.",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-      alt: "Hotel Data Dashboard",
-      tags: ["Power BI", "DAX", "Power Query"],
-      githubUrl: "https://github.com/mhnayeem001/Power-BI-Hotel-Management-Data-Analysis-",
-      category: "Power BI",
-      icon: <BarChart2 className="h-5 w-5" />
-    },
-    {
-      title: "Bengali License Plate Recognition",
-      description: "License plate recognition system using MobileNet and Real-ESRGAN for image enhancement.",
-      image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-      alt: "License Plate Recognition",
-      tags: ["Python", "MobileNet", "Real-ESRGAN"],
-      githubUrl: "https://github.com/mhnayeem001/CVPR",
-      category: "Machine Learning",
-      icon: <BrainCircuit className="h-5 w-5" />
-    },
-    {
-      title: "CNN-Based Attendance System",
-      description: "Facial recognition attendance system using CNN, OpenCV and TensorFlow with real-time detection.",
-      image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-      alt: "Facial Recognition System",
-      tags: ["Python", "OpenCV", "TensorFlow"],
-      githubUrl: "https://github.com/mhnayeem001/CVPR",
-      category: "Machine Learning",
-      icon: <BrainCircuit className="h-5 w-5" />
-    },
-    {
-      title: "Stroke Prediction Analysis",
-      description: "Stroke risk prediction using statistical analysis and correlation modeling in R with visualization.",
-      image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-      alt: "Stroke Prediction Analysis",
-      tags: ["R", "ggplot2", "Statistics"],
-      githubUrl: "https://github.com/mhnayeem001/Data-Science",
-      category: "Data Science",
-      icon: <Database className="h-5 w-5" />
-    },
-    {
-      title: "Wi-Steer Racing Controller",
-      description: "Wireless ESP32 steering wheel controller for PC racing games with sensor integration.",
-      image: "https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-      alt: "Racing Controller",
-      tags: ["ESP32", "IoT", "HCI"],
-      githubUrl: "https://www.linkedin.com/posts/mahadihasannayeem_check-out-the-demo-video-details-we-activity-7344292748415422464-wR4e",
-      category: "IoT",
-      icon: <Cpu className="h-5 w-5" />
-    },
-    {
-      title: "Elderly Care Monitoring System",
-      description: "Web application for elderly care with real-time reporting using PHP, JavaScript and AJAX.",
-      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-      alt: "Elderly Care System",
-      tags: ["HTML", "PHP", "JavaScript"],
-      githubUrl: "https://github.com/mhnayeem001/Web-Tech",
-      category: "Web Development",
-      icon: <Code className="h-5 w-5" />
-    }
-  ];
-
-  const categories = [
-    "All",
-    "Power BI",
-    "Machine Learning",
-    "Data Science",
-    "IoT",
-    "Web Development"
-  ];
-
-  const filteredProjects = activeFilter === "All" 
-    ? projects 
-    : projects.filter(project => project.category === activeFilter);
-
-  const getTagColor = (tag: string) => {
-    const colorMap: Record<string, string> = {
-      // Power BI tags
-      "Power BI": colors.primary.light,
-      "Data Analysis": colors.primary.light,
-      "DAX": colors.primary.light,
-      "Power Query": colors.primary.light,
-      "Economics": colors.primary.light,
-      "Environment": colors.primary.light,
-
-      // Machine Learning tags
-      "Python": colors.secondary.light,
-      "TensorFlow": colors.secondary.light,
-      "OpenCV": colors.secondary.light,
-      "MobileNet": colors.secondary.light,
-      "Real-ESRGAN": colors.secondary.light,
-
-      // Data Science tags
-      "R": colors.accent.light,
-      "ggplot2": colors.accent.light,
-      "Statistics": colors.accent.light,
-
-      // Other tags
-      "ESP32": colors.neutral.light,
-      "IoT": colors.neutral.light,
-      "HCI": colors.neutral.light,
-      "HTML": colors.neutral.light,
-      "PHP": colors.neutral.light,
-      "JavaScript": colors.neutral.light
-    };
-    return colorMap[tag] || colors.neutral.light;
-  };
-
-  const getCategoryColor = (category: string) => {
-    switch(category) {
-      case "Power BI": return colors.primary;
-      case "Machine Learning": return colors.secondary;
-      case "Data Science": return colors.accent;
-      default: return colors.neutral;
+  const getCategoryIcon = (category: ProjectItem["category"]) => {
+    switch (category) {
+      case "Power BI":
+        return <BarChart3 className="h-4 w-4" />;
+      case "Data Science":
+        return <Database className="h-4 w-4" />;
+      case "Web & Analytics":
+        return <Code2 className="h-4 w-4" />;
     }
   };
 
   return (
-    <section id="projects" className="py-20 bg-white">
+    <section id="projects" className="py-24 bg-white border-t border-slate-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={isVisible ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8 }}
-          className="text-center mb-16"
-        >
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Projects Portfolio
+        <div className="text-center mb-12">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold uppercase tracking-wider mb-3">
+            Selected Work
+          </span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+            Featured Projects
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Transforming raw data into actionable insights through innovative solutions
+          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
+            Enterprise BI dashboards, statistical research studies, and custom full-stack analytics platforms.
           </p>
-        </motion.div>
+        </div>
 
         {/* Category Filter */}
-        <div className="flex flex-wrap justify-center gap-3 mb-12">
-          {categories.map((category) => {
-            const categoryColor = getCategoryColor(category);
-            return (
-              <button
-                key={category}
-                onClick={() => setActiveFilter(category)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
-                  activeFilter === category
-                    ? `${categoryColor.medium} text-white shadow-md`
-                    : "bg-gray-100 text-gray-700 hover:bg-gray-200"
-                }`}
-              >
-                {category}
-              </button>
-            );
-          })}
+        <div className="flex flex-wrap justify-center gap-2.5 mb-12">
+          {categories.map((category) => (
+            <button
+              key={category}
+              onClick={() => setActiveFilter(category)}
+              className={`px-4 py-2 rounded-full text-sm font-semibold transition-all ${
+                activeFilter === category
+                  ? "bg-slate-900 text-white shadow-md"
+                  : "bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900"
+              }`}
+            >
+              {category}
+            </button>
+          ))}
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {filteredProjects.map((project, index) => {
-            const categoryColor = getCategoryColor(project.category);
-            return (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 30, scale: 0.95 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                transition={{ duration: 0.5, delay: index * 0.12 }}
-                whileHover={{ scale: 1.03, y: -10, boxShadow: "0 0 20px 3px rgba(72, 199, 255, 0.6)" }}
-                className="relative bg-white border border-gray-200 rounded-xl shadow-lg overflow-hidden cursor-pointer flex flex-col h-[480px] max-h-[480px]"
-              >
-                <div className="relative h-56 overflow-hidden rounded-t-xl">
-                  <img
-                    src={project.image}
-                    alt={project.alt}
-                    className="w-full h-full object-cover transition-transform duration-700 ease-in-out hover:scale-105"
-                    loading="lazy"
-                  />
-                  <div
-                    className={`absolute top-3 right-3 p-3 rounded-full ${categoryColor.light} shadow-md flex items-center justify-center`}
-                    title={project.category}
-                  >
-                    {project.icon}
-                  </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          {filteredProjects.map((project, index) => (
+            <motion.div
+              key={project.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.1 }}
+              transition={{ duration: 0.4, delay: index * 0.06 }}
+              className="group bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-xl hover:border-blue-300 overflow-hidden flex flex-col transition-all duration-300"
+            >
+              <div className="relative h-48 overflow-hidden bg-slate-100">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
+                <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 backdrop-blur-sm text-white text-xs font-semibold">
+                  {project.year}
+                </div>
+                <div className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 backdrop-blur-sm text-slate-800 text-xs font-semibold flex items-center gap-1.5 shadow-sm">
+                  {getCategoryIcon(project.category)}
+                  <span>{project.category}</span>
+                </div>
+              </div>
+
+              <div className="p-6 flex flex-col flex-grow justify-between">
+                <div>
+                  <h3 className="text-lg font-bold text-slate-900 leading-snug mb-2.5 group-hover:text-blue-700 transition-colors">
+                    {project.title}
+                  </h3>
+                  <p className="text-sm text-slate-600 leading-relaxed mb-5">
+                    {project.description}
+                  </p>
                 </div>
 
-                <div className="p-6 flex flex-col flex-grow justify-between">
-                  <div>
-                    <h3 className="text-xl font-semibold tracking-wide text-gray-900 mb-2">
-                      {project.title}
-                    </h3>
-                    <p className="text-gray-600 leading-relaxed mb-4 max-h-24 overflow-hidden">
-                      {project.description}
-                    </p>
+                <div>
+                  <div className="flex flex-wrap gap-1.5 mb-5">
+                    {project.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700"
+                      >
+                        {tag}
+                      </span>
+                    ))}
                   </div>
 
-                  <div>
-                    <div className="flex flex-wrap gap-2 mb-6">
-                      {project.tags.map((tag, tagIndex) => (
-                        <span
-                          key={tagIndex}
-                          className={`px-3 py-1 rounded-full text-xs font-medium tracking-wide
-                            ${getTagColor(tag)} select-none`}
+                  <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
+                    {project.isPrivate ? (
+                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg">
+                        <Lock className="h-3.5 w-3.5" />
+                        Private Repository
+                      </span>
+                    ) : (
+                      <>
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-800 transition-colors"
                         >
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
-
-                    <div className="flex justify-between items-center pt-3 border-t border-gray-200">
-                      <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-cyan-600 hover:text-cyan-800 flex items-center gap-1 font-semibold tracking-wide transition-colors"
-                      >
-                        View Project <ExternalLink className="h-5 w-5" />
-                      </a>
-
-                      <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="p-2 rounded-full hover:bg-gray-100 transition-colors"
-                        aria-label={`GitHub repo for ${project.title}`}
-                      >
-                        <Github className="h-6 w-6 text-gray-600 hover:text-gray-900" />
-                      </a>
-                    </div>
+                          GitHub Repository
+                          <ExternalLink className="h-4 w-4" />
+                        </a>
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="p-2 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100 transition-colors"
+                          aria-label={`GitHub repo for ${project.title}`}
+                        >
+                          <Github className="h-4 w-4" />
+                        </a>
+                      </>
+                    )}
                   </div>
                 </div>
-              </motion.div>
-            );
-          })}
+              </div>
+            </motion.div>
+          ))}
         </div>
 
-        <div className="text-center mt-16">
+        <div className="text-center mt-14">
           <a
             href="https://github.com/mhnayeem001?tab=repositories"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-md shadow-md hover:shadow-lg transition-all font-medium"
+            className="inline-flex items-center gap-2 bg-slate-900 hover:bg-blue-700 text-white px-7 py-3.5 rounded-xl shadow-md hover:shadow-lg transition-all font-semibold text-sm"
           >
-            View All Projects
+            <Github className="h-4 w-4" />
+            Explore All Repositories on GitHub
           </a>
         </div>
       </div>

@@ -1,10 +1,6 @@
-import { Linkedin, Github, Facebook, Instagram, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { useState } from "react";
+import { Linkedin, Github, Mail, Phone } from "lucide-react";
 
 const Footer = () => {
-  const [isLight, setIsLight] = useState(false);
-
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
@@ -12,165 +8,103 @@ const Footer = () => {
     }
   };
 
-  const toggleNameColor = () => {
-    setIsLight(!isLight);
-  };
-
   return (
-    <footer className="bg-slate-900 text-white py-12">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+    <footer className="bg-slate-950 text-white py-14 border-t border-slate-800">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           <div className="md:col-span-2">
-            {/* Toggle Color on Click */}
-            <h3
-              onClick={toggleNameColor}
-              className={`text-2xl font-bold mb-4 cursor-pointer transition-colors duration-300 ${
-                isLight ? "text-slate-300" : "text-white"
-              }`}
-            >
-              Mahadi Hasan Nayeem
-            </h3>
-
-            <p className="text-slate-400 mb-4">
-              Computer Science & Engineering student passionate about data
-              science, machine learning, and business intelligence solutions.
+            <div className="flex items-center gap-2.5 mb-4">
+              <span className="h-9 w-9 rounded-lg bg-gradient-to-br from-blue-600 to-indigo-600 text-white font-bold text-sm flex items-center justify-center">
+                MN
+              </span>
+              <h3 className="text-xl font-bold tracking-tight">
+                Md. Mahadi Hasan Nayeem
+              </h3>
+            </div>
+            <p className="text-slate-400 text-sm leading-relaxed max-w-md mb-5">
+              Executive, Analytics &amp; Insights at Sokrio Technologies Ltd.
+              M.Sc. candidate in Applied Statistics &amp; Data Science at
+              Jahangirnagar University. Turning enterprise data into strategic
+              decisions.
             </p>
-
-            {/* Social Icons with Links */}
-            <div className="flex space-x-4">
+            <div className="flex items-center gap-3">
               <a
                 href="https://www.linkedin.com/in/mahadihasannayeem/"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:border-blue-500 transition-colors"
               >
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="text-slate-400 hover:text-white"
-                >
-                  <Linkedin className="h-5 w-5" />
-                </Button>
+                <Linkedin className="h-4 w-4" />
               </a>
-
               <a
                 href="https://github.com/mhnayeem001"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="GitHub"
+                className="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:border-blue-500 transition-colors"
               >
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="text-slate-400 hover:text-white"
-                >
-                  <Github className="h-5 w-5" />
-                </Button>
+                <Github className="h-4 w-4" />
               </a>
-
               <a
-                href="https://x.com/mhnayem79521711?s=21"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="mailto:mhnayem01@gmail.com"
+                aria-label="Email"
+                className="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:border-blue-500 transition-colors"
               >
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="text-slate-400 hover:text-white"
-                >
-                  <X className="h-5 w-5" />
-                </Button>
+                <Mail className="h-4 w-4" />
               </a>
-
               <a
-                href="https://www.facebook.com/mh.nayeem.01"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="tel:+8801638001725"
+                aria-label="Phone"
+                className="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:border-blue-500 transition-colors"
               >
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="text-slate-400 hover:text-white"
-                >
-                  <Facebook className="h-5 w-5" />
-                </Button>
-              </a>
-
-              <a
-                href="https://www.instagram.com/mahadi_hasan_nayem/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="text-slate-400 hover:text-white"
-                >
-                  <Instagram className="h-5 w-5" />
-                </Button>
+                <Phone className="h-4 w-4" />
               </a>
             </div>
           </div>
 
           <div>
-            <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
-            <ul className="space-y-2">
-              <li>
-                <button
-                  onClick={() => scrollToSection("about")}
-                  className="text-slate-400 hover:text-white transition-colors"
-                >
-                  About
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => scrollToSection("skills")}
-                  className="text-slate-400 hover:text-white transition-colors"
-                >
-                  Skills
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => scrollToSection("projects")}
-                  className="text-slate-400 hover:text-white transition-colors"
-                >
-                  Projects
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => scrollToSection("contact")}
-                  className="text-slate-400 hover:text-white transition-colors"
-                >
-                  Contact
-                </button>
-              </li>
+            <h4 className="text-sm font-semibold uppercase tracking-wider text-slate-300 mb-4">
+              Navigation
+            </h4>
+            <ul className="space-y-2.5 text-sm">
+              {[
+                { id: "about", label: "About" },
+                { id: "experience", label: "Experience" },
+                { id: "education", label: "Education" },
+                { id: "skills", label: "Skills" },
+                { id: "projects", label: "Projects" },
+                { id: "publications", label: "Credentials" },
+              ].map((link) => (
+                <li key={link.id}>
+                  <button
+                    onClick={() => scrollToSection(link.id)}
+                    className="text-slate-400 hover:text-white transition-colors"
+                  >
+                    {link.label}
+                  </button>
+                </li>
+              ))}
             </ul>
           </div>
 
           <div>
-            <h4 className="text-lg font-semibold mb-4">Expertise</h4>
-            <ul className="space-y-2">
-              <li>
-                <span className="text-slate-400">Data Analysis</span>
-              </li>
-              <li>
-                <span className="text-slate-400">Machine Learning</span>
-              </li>
-              <li>
-                <span className="text-slate-400">Computer Vision</span>
-              </li>
-              <li>
-                <span className="text-slate-400">Power BI Development</span>
-              </li>
+            <h4 className="text-sm font-semibold uppercase tracking-wider text-slate-300 mb-4">
+              Core Expertise
+            </h4>
+            <ul className="space-y-2.5 text-sm text-slate-400">
+              <li>Power BI &amp; Executive Dashboards</li>
+              <li>Geospatial / Map-Based Analytics</li>
+              <li>SQL, Python &amp; ETL Automation</li>
+              <li>Forecasting &amp; Applied Statistics</li>
+              <li>Custom Web Analytics (React/Next.js)</li>
             </ul>
           </div>
         </div>
 
-        <div className="border-t border-slate-800 mt-8 pt-8 text-center">
-          <p className="text-slate-400">
-            © 2024 Mahadi Hasan Nayeem. All rights reserved.
-          </p>
+        <div className="border-t border-slate-800/80 mt-10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>© 2026 Md. Mahadi Hasan Nayeem. All rights reserved.</p>
+          <p>Kuril, Dhaka, Bangladesh</p>
         </div>
       </div>
     </footer>
