@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Md. Mahadi Hasan Nayeem | Data Analyst &amp; BI Executive</title>
+    <meta
+      name="description"
+      content="Portfolio of Md. Mahadi Hasan Nayeem — Executive, Analytics & Insights | Business Intelligence | Data Analyst specializing in Power BI, SQL, Python, Geospatial Analytics, and Executive Dashboards."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-white text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+    <!-- Navigation -->
+    <nav
+      id="navbar"
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 backdrop-blur-md bg-white/70 border-b border-transparent"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <a href="#home" class="flex items-center gap-2.5 group">
+            <span
+              class="h-9 w-9 rounded-lg bg-gradient-to-br from-blue-600 to-indigo-700 text-white font-bold text-sm flex items-center justify-center shadow-sm group-hover:shadow-md transition-shadow"
+            >
+              MN
+            </span>
+            <span class="text-base sm:text-lg font-bold tracking-tight text-slate-900 group-hover:text-blue-700 transition-colors">
+              Mahadi Hasan Nayeem
+            </span>
+          </a>
+
+          <!-- Desktop Nav -->
+          <div class="hidden lg:flex items-center gap-1">
+            <a href="#home" class="nav-link active px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100/70 transition-colors">Home</a>
+            <a href="#about" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100/70 transition-colors">About</a>
+            <a href="#experience" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100/70 transition-colors">Experience</a>
+            <a href="#education" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100/70 transition-colors">Education</a>
+            <a href="#skills" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100/70 transition-colors">Skills</a>
+            <a href="#projects" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100/70 transition-colors">Projects</a>
+            <a href="#publications" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100/70 transition-colors">Credentials</a>
+            <a href="#contact" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100/70 transition-colors">Contact</a>
+            <a
+              href="./Mahadi-Hasan-Nayeem-CV.pdf"
+              download="Mahadi_Hasan_Nayeem_CV.pdf"
+              class="ml-3 inline-flex items-center gap-1.5 bg-slate-900 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-sm transition-colors"
+            >
+              <i data-lucide="download" class="h-3.5 w-3.5"></i>
+              Resume
+            </a>
+          </div>
+
+          <!-- Mobile Nav Toggle -->
+          <div class="lg:hidden flex items-center gap-2">
+            <a
+              href="./Mahadi-Hasan-Nayeem-CV.pdf"
+              download="Mahadi_Hasan_Nayeem_CV.pdf"
+              class="inline-flex items-center gap-1.5 border border-slate-300 bg-white text-slate-800 text-xs font-semibold px-3 py-1.5 rounded-lg"
+            >
+              <i data-lucide="download" class="h-3.5 w-3.5"></i>
+              CV
+            </a>
+            <button
+              id="mobile-menu-toggle"
+              aria-label="Toggle navigation menu"
+              class="p-2 rounded-lg text-slate-700 hover:bg-slate-100"
+            >
+              <i id="menu-icon-open" data-lucide="menu" class="h-5 w-5"></i>
+              <i id="menu-icon-close" data-lucide="x" class="h-5 w-5 hidden"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 pb-4 pt-2 space-y-1">
+          <a href="#home" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Home</a>
+          <a href="#about" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">About</a>
+          <a href="#experience" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Experience</a>
+          <a href="#education" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Education</a>
+          <a href="#skills" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Skills</a>
+          <a href="#projects" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Projects</a>
+          <a href="#publications" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Credentials</a>
+          <a href="#contact" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section
+        id="home"
+        class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-b from-slate-50 via-white to-blue-50/40 pt-24 pb-20"
+      >
+        <div class="pointer-events-none absolute inset-0 opacity-35 hero-grid"></div>
+        <div
+          class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-96 w-[44rem] rounded-full bg-gradient-to-r from-blue-200/40 via-indigo-200/40 to-cyan-200/40 blur-3xl"
+        ></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <!-- Profile Image 1 -->
+          <div class="relative mx-auto mb-7 w-40 h-40 sm:w-44 sm:h-44">
+            <div class="absolute -inset-1.5 rounded-full bg-gradient-to-tr from-blue-600 via-indigo-500 to-cyan-400 opacity-80 blur-sm"></div>
+            <div class="relative w-full h-full rounded-full p-1 bg-white shadow-xl">
+              <img
+                src="./images/profile-hero.jpeg"
+                alt="Md. Mahadi Hasan Nayeem"
+                class="w-full h-full rounded-full object-cover object-top"
+              />
+            </div>
+            <div
+              title="Executive, Analytics & Insights"
+              class="absolute bottom-1 right-1 bg-white p-2 rounded-full shadow-lg border border-slate-100"
+            >
+              <i data-lucide="bar-chart-3" class="h-5 w-5 text-blue-600"></i>
+            </div>
+          </div>
+
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-blue-800 text-xs sm:text-sm font-medium mb-6">
+            <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Executive, Analytics &amp; Insights at Sokrio Technologies Ltd.
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-slate-900 mb-4">
+            Md. Mahadi Hasan
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600">
+              Nayeem
+            </span>
+          </h1>
+
+          <p class="text-lg sm:text-xl md:text-2xl font-medium text-slate-700 mb-5">
+            Data Analyst &nbsp;•&nbsp; Business Intelligence &nbsp;•&nbsp; Geospatial &amp; Executive Analytics
+          </p>
+
+          <p class="max-w-3xl mx-auto text-base sm:text-lg text-slate-600 leading-relaxed mb-8">
+            Building automated live dashboards, Bangladesh map-based geospatial analyses,
+            and executive intelligence solutions for enterprise clients—combining statistical
+            rigor with Power BI, SQL, Python, and modern web analytics.
+          </p>
+
+          <!-- Contact Quick Links -->
+          <div class="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-600 mb-10">
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="map-pin" class="h-4 w-4 text-blue-600"></i>
+              Kuril, Dhaka, Bangladesh
+            </span>
+            <span class="text-slate-300 hidden sm:inline">|</span>
+            <a href="mailto:mhnayem01@gmail.com" class="inline-flex items-center gap-1.5 hover:text-blue-700 transition-colors">
+              <i data-lucide="mail" class="h-4 w-4 text-blue-600"></i>
+              mhnayem01@gmail.com
+            </a>
+            <span class="text-slate-300 hidden sm:inline">|</span>
+            <a href="https://www.linkedin.com/in/mahadihasannayeem/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-blue-700 transition-colors">
+              <i data-lucide="linkedin" class="h-4 w-4 text-blue-600"></i>
+              LinkedIn
+            </a>
+            <span class="text-slate-300 hidden sm:inline">|</span>
+            <a href="https://github.com/mhnayeem001" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-blue-700 transition-colors">
+              <i data-lucide="github" class="h-4 w-4 text-slate-800"></i>
+              GitHub
+            </a>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row justify-center gap-4 mb-14">
+            <a
+              href="#contact"
+              class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-8 h-12 text-base font-semibold shadow-lg shadow-blue-600/20 hover:shadow-xl transition-all rounded-xl"
+            >
+              Let's Collaborate
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+            <a
+              href="./Mahadi-Hasan-Nayeem-CV.pdf"
+              download="Mahadi_Hasan_Nayeem_CV.pdf"
+              class="inline-flex items-center justify-center gap-2 border-2 border-slate-300 hover:border-blue-600 bg-white text-slate-800 hover:text-blue-700 px-8 h-12 text-base font-semibold shadow-sm hover:shadow-md transition-all rounded-xl"
+            >
+              <i data-lucide="download" class="h-4 w-4"></i>
+              Download Updated CV
+            </a>
+          </div>
+
+          <!-- Key Impact Metrics -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
+            <div class="bg-white/90 backdrop-blur-sm p-5 rounded-2xl shadow-sm border border-slate-200/80 hover:border-blue-300 hover:shadow-md transition-all">
+              <div class="flex items-center justify-center sm:justify-start gap-4">
+                <div class="p-3 bg-blue-50 rounded-xl text-blue-600 border border-blue-100">
+                  <i data-lucide="bar-chart-3" class="h-5 w-5"></i>
+                </div>
+                <div class="text-left">
+                  <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">50+</div>
+                  <div class="text-xs sm:text-sm font-medium text-slate-500">Automated Live Dashboards</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white/90 backdrop-blur-sm p-5 rounded-2xl shadow-sm border border-slate-200/80 hover:border-blue-300 hover:shadow-md transition-all">
+              <div class="flex items-center justify-center sm:justify-start gap-4">
+                <div class="p-3 bg-blue-50 rounded-xl text-blue-600 border border-blue-100">
+                  <i data-lucide="building-2" class="h-5 w-5"></i>
+                </div>
+                <div class="text-left">
+                  <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">53+</div>
+                  <div class="text-xs sm:text-sm font-medium text-slate-500">Enterprise Clients Served</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white/90 backdrop-blur-sm p-5 rounded-2xl shadow-sm border border-slate-200/80 hover:border-blue-300 hover:shadow-md transition-all">
+              <div class="flex items-center justify-center sm:justify-start gap-4">
+                <div class="p-3 bg-blue-50 rounded-xl text-blue-600 border border-blue-100">
+                  <i data-lucide="database" class="h-5 w-5"></i>
+                </div>
+                <div class="text-left">
+                  <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">1.8M+</div>
+                  <div class="text-xs sm:text-sm font-medium text-slate-500">Outlets &amp; 500M+ Records</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="py-24 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16 reveal">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold uppercase tracking-wider mb-3">
+              About Me
+            </span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+              Bridging Statistical Rigor &amp; Executive Intelligence
+            </h2>
+            <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+              Analytics &amp; Insights Executive turning nationwide datasets into clear, measurable commercial decisions.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Profile Image 2 -->
+            <div class="lg:col-span-5 reveal">
+              <div class="relative max-w-md mx-auto">
+                <div class="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-blue-600/20 via-indigo-500/20 to-cyan-400/20 blur-xl"></div>
+                <div class="relative rounded-2xl overflow-hidden border border-slate-200 bg-white p-2 shadow-xl">
+                  <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-slate-100">
+                    <img
+                      src="./images/profile-about.jpeg"
+                      alt="Md. Mahadi Hasan Nayeem at 24th Convocation Ceremony"
+                      class="w-full h-full object-cover object-top hover:scale-[1.02] transition-transform duration-500"
+                    />
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/80 via-slate-950/35 to-transparent p-5 text-white">
+                      <p class="text-sm font-semibold">Md. Mahadi Hasan Nayeem</p>
+                      <p class="text-xs text-slate-200">B.Sc. in CSE (AIUB) • M.Sc. Candidate (Jahangirnagar University)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Summary & Stats -->
+            <div class="lg:col-span-7 space-y-6 reveal">
+              <div class="p-7 rounded-2xl border border-slate-200 bg-slate-50/60 shadow-sm">
+                <h3 class="text-2xl font-bold text-slate-900 mb-4">Professional Summary</h3>
+                <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-4">
+                  I am an <span class="font-semibold text-slate-900">Analytics &amp; Insights Executive</span>
+                  with over one year of full-time experience building automated live dashboards,
+                  Bangladesh map-based geospatial analyses, advanced data analysis, and executive
+                  intelligence solutions for enterprise clients.
+                </p>
+                <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-6">
+                  Currently pursuing an <span class="font-semibold text-blue-700">M.Sc. in Applied Statistics and Data Science</span>
+                  at Jahangirnagar University, I combine statistical thinking with modern BI and
+                  custom web analytics tools to translate complex operational data into clear,
+                  data-driven business strategies.
+                </p>
+
+                <ul class="space-y-2.5 text-sm sm:text-base text-slate-700">
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                    <span>Automated live BI &amp; custom web dashboards for 53+ enterprise clients</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                    <span>Bangladesh map-based geospatial analytics across 1.8M+ retail outlets</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                    <span>End-to-end ETL automation, forecasting, regression &amp; cohort modeling</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                    <span>M.Sc. in Applied Statistics &amp; Data Science at Jahangirnagar University</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 hover:border-blue-300 hover:shadow-md transition-all">
+                  <div class="w-9 h-9 rounded-lg bg-blue-600 text-white flex items-center justify-center mb-3">
+                    <i data-lucide="bar-chart-3" class="h-5 w-5"></i>
+                  </div>
+                  <div class="text-2xl font-extrabold text-slate-900">50+</div>
+                  <div class="text-xs font-medium text-slate-500 mt-0.5">Live Dashboards</div>
+                </div>
+
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 hover:border-blue-300 hover:shadow-md transition-all">
+                  <div class="w-9 h-9 rounded-lg bg-indigo-600 text-white flex items-center justify-center mb-3">
+                    <i data-lucide="trending-up" class="h-5 w-5"></i>
+                  </div>
+                  <div class="text-2xl font-extrabold text-slate-900">53+</div>
+                  <div class="text-xs font-medium text-slate-500 mt-0.5">Enterprise Clients</div>
+                </div>
+
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 hover:border-blue-300 hover:shadow-md transition-all">
+                  <div class="w-9 h-9 rounded-lg bg-teal-600 text-white flex items-center justify-center mb-3">
+                    <i data-lucide="database" class="h-5 w-5"></i>
+                  </div>
+                  <div class="text-2xl font-extrabold text-slate-900">500M+</div>
+                  <div class="text-xs font-medium text-slate-500 mt-0.5">Records Analyzed</div>
+                </div>
+
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 hover:border-blue-300 hover:shadow-md transition-all">
+                  <div class="w-9 h-9 rounded-lg bg-slate-800 text-white flex items-center justify-center mb-3">
+                    <i data-lucide="award" class="h-5 w-5"></i>
+                  </div>
+                  <div class="text-2xl font-extrabold text-slate-900">3.78</div>
+                  <div class="text-xs font-medium text-slate-500 mt-0.5">B.Sc. CGPA (AIUB)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Work Experience Section -->
+      <section id="experience" class="py-24 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16 reveal">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-blue-100/70 text-blue-700 text-xs font-semibold uppercase tracking-wider mb-3">
+              Career History
+            </span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+              Work Experience
+            </h2>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+              Delivering enterprise business intelligence, ETL automation, and strategic analytics across FMCG, retail, and technology sectors.
+            </p>
+          </div>
+
+          <div class="space-y-8">
+            <!-- Sokrio -->
+            <div class="reveal bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-blue-200 transition-all overflow-hidden p-6 sm:p-8">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+                <div class="flex items-center gap-4">
+                  <div class="w-16 h-16 rounded-xl bg-white border border-slate-200 p-2 flex items-center justify-center shrink-0 shadow-sm">
+                    <img src="./logos/sokrio.jpeg" alt="Sokrio Technologies Ltd. logo" class="w-full h-full object-contain" />
+                  </div>
+                  <div>
+                    <div class="flex flex-wrap items-center gap-2.5 mb-1">
+                      <h3 class="text-xl sm:text-2xl font-bold text-slate-900">Executive, Analytics &amp; Insights</h3>
+                      <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                        Current Role
+                      </span>
+                    </div>
+                    <div class="flex items-center gap-2 text-base font-semibold text-blue-700">
+                      <i data-lucide="briefcase" class="h-4 w-4"></i>
+                      <span>Sokrio Technologies Ltd.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap sm:flex-col sm:items-end gap-2 text-sm text-slate-500">
+                  <span class="inline-flex items-center gap-1.5 font-medium text-slate-700 bg-slate-100 px-3 py-1 rounded-lg">
+                    <i data-lucide="calendar" class="h-4 w-4 text-blue-600"></i>
+                    Nov 2025 – Present
+                  </span>
+                  <span class="inline-flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="h-4 w-4 text-slate-400"></i>
+                    Dhaka, Bangladesh
+                  </span>
+                </div>
+              </div>
+
+              <ul class="mt-6 space-y-3 text-slate-600 leading-relaxed text-sm sm:text-base">
+                <li class="flex items-start gap-3">
+                  <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                  <span>Built and maintained <strong>50+ automated live dashboards</strong> serving <strong>53+ enterprise clients</strong>, selecting the right stack—Power BI, SQL, Excel, Google Sheets, Python, or custom web dashboards (HTML, JavaScript, React, Next.js)—based on client needs.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                  <span>Analyzed nationwide retail-chain datasets spanning <strong>1.8M+ outlets</strong> and <strong>500M+ records</strong> to uncover territory gaps, regional distribution coverage, and growth opportunities across Bangladesh using map-based geospatial analytics.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                  <span>Automated recurring <strong>ETL, data cleaning, and reporting pipelines</strong>, compressing multi-day and repetitive 20-minute manual client tasks down to minutes while improving data reliability.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                  <span>Delivered <strong>sales and target forecasting, regression analyses, and cohort studies</strong> to support executive intelligence and data-driven commercial planning.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                  <span>Led end-to-end <strong>stakeholder management</strong> directly with leading FMCG and industrial enterprises, translating business requirements into actionable insights and strategic reviews.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                  <span>Conducted cross-industry data analysis and contributed to thought leadership by translating market trends, retailer behavior, and churn patterns into executive insights.</span>
+                </li>
+              </ul>
+
+              <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">Power BI</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">SQL</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">Python</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">Excel</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">Google Sheets</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">React / Next.js</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">Geospatial Analytics</span>
+              </div>
+            </div>
+
+            <!-- Techmak -->
+            <div class="reveal bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-blue-200 transition-all overflow-hidden p-6 sm:p-8">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+                <div class="flex items-center gap-4">
+                  <div class="w-16 h-16 rounded-xl bg-white border border-slate-200 p-2 flex items-center justify-center shrink-0 shadow-sm">
+                    <img src="./logos/techmak.jpeg" alt="Techmak Technology logo" class="w-full h-full object-contain" />
+                  </div>
+                  <div>
+                    <div class="flex flex-wrap items-center gap-2.5 mb-1">
+                      <h3 class="text-xl sm:text-2xl font-bold text-slate-900">Data Analyst Intern</h3>
+                      <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200">
+                        Internship
+                      </span>
+                    </div>
+                    <div class="flex items-center gap-2 text-base font-semibold text-blue-700">
+                      <i data-lucide="briefcase" class="h-4 w-4"></i>
+                      <span>Techmak Technology</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap sm:flex-col sm:items-end gap-2 text-sm text-slate-500">
+                  <span class="inline-flex items-center gap-1.5 font-medium text-slate-700 bg-slate-100 px-3 py-1 rounded-lg">
+                    <i data-lucide="calendar" class="h-4 w-4 text-blue-600"></i>
+                    Jun 2025 – Oct 2025
+                  </span>
+                  <span class="inline-flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="h-4 w-4 text-slate-400"></i>
+                    Dhaka, Bangladesh
+                  </span>
+                </div>
+              </div>
+
+              <ul class="mt-6 space-y-3 text-slate-600 leading-relaxed text-sm sm:text-base">
+                <li class="flex items-start gap-3">
+                  <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                  <span>Developed <strong>5 interactive dashboards</strong> monitoring departmental budgets, organizational expenditures, and financial KPIs for leadership review sessions.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-600 shrink-0 mt-0.5"></i>
+                  <span>Analyzed spending patterns and cost variances using <strong>Power BI, Excel, Python, and R</strong> to support expense tracking and budget planning.</span>
+                </li>
+              </ul>
+
+              <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">Power BI</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">Excel</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">Python</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">R</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">Financial KPIs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="py-24 bg-white border-t border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16 reveal">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold uppercase tracking-wider mb-3">
+              Academic Background
+            </span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+              Education
+            </h2>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+              Combining Computer Science engineering fundamentals with advanced Applied Statistics &amp; Data Science.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- JU -->
+            <div class="reveal group bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200 hover:border-blue-300 p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+              <div>
+                <div class="flex items-start gap-4 mb-4">
+                  <div class="w-16 h-16 rounded-xl bg-white border border-slate-200 p-2 flex items-center justify-center shrink-0 shadow-sm">
+                    <img src="./logos/ju.png" alt="Jahangirnagar University logo" class="w-full h-full object-contain" />
+                  </div>
+                  <div class="flex-1">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold mb-2 bg-emerald-50 text-emerald-700 border border-emerald-200">
+                      In Progress
+                    </span>
+                    <h3 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-700 transition-colors">
+                      Master of Science (M.Sc.) in Applied Statistics and Data Science
+                    </h3>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 text-sm font-semibold text-blue-700 mb-3">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 shrink-0"></i>
+                  <span>Jahangirnagar University</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Focusing on applied statistical modeling, advanced data science methodologies, and quantitative research.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs font-medium text-slate-500">
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="calendar" class="h-3.5 w-3.5 text-blue-600"></i>
+                  Apr 2026 – Present
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="map-pin" class="h-3.5 w-3.5 text-slate-400"></i>
+                  Savar, Dhaka
+                </span>
+              </div>
+            </div>
+
+            <!-- AIUB -->
+            <div class="reveal group bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200 hover:border-blue-300 p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+              <div>
+                <div class="flex items-start gap-4 mb-4">
+                  <div class="w-16 h-16 rounded-xl bg-white border border-slate-200 p-2 flex items-center justify-center shrink-0 shadow-sm">
+                    <img src="./logos/aiub.png" alt="AIUB logo" class="w-full h-full object-contain" />
+                  </div>
+                  <div class="flex-1">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold mb-2 bg-amber-50 text-amber-800 border border-amber-200">
+                      <i data-lucide="award" class="h-3 w-3"></i>
+                      CGPA: 3.78 / 4.00
+                    </span>
+                    <h3 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-700 transition-colors">
+                      Bachelor of Science (B.Sc.) in Computer Science and Engineering
+                    </h3>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 text-sm font-semibold text-blue-700 mb-3">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 shrink-0"></i>
+                  <span>American International University-Bangladesh (AIUB)</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Graduated with distinction and awarded the Dean's List Honor Award in both 2023 and 2024.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs font-medium text-slate-500">
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="calendar" class="h-3.5 w-3.5 text-blue-600"></i>
+                  2022 – 2025
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="map-pin" class="h-3.5 w-3.5 text-slate-400"></i>
+                  Dhaka, Bangladesh
+                </span>
+              </div>
+            </div>
+
+            <!-- MEH Arif College -->
+            <div class="reveal group bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200 hover:border-blue-300 p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+              <div>
+                <div class="flex items-start gap-4 mb-4">
+                  <div class="w-16 h-16 rounded-xl bg-white border border-slate-200 p-2 flex items-center justify-center shrink-0 shadow-sm">
+                    <img src="./logos/arif-college.png" alt="MEH Arif College logo" class="w-full h-full object-contain" />
+                  </div>
+                  <div class="flex-1">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold mb-2 bg-blue-50 text-blue-700 border border-blue-100">
+                      Science Group
+                    </span>
+                    <h3 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-700 transition-colors">
+                      Higher Secondary Certificate (HSC) — Science
+                    </h3>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 text-sm font-semibold text-blue-700 mb-3">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 shrink-0"></i>
+                  <span>MEH Arif College</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Completed higher secondary education with a strong foundation in mathematics, physics, and analytical sciences.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs font-medium text-slate-500">
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="calendar" class="h-3.5 w-3.5 text-blue-600"></i>
+                  Higher Secondary
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="map-pin" class="h-3.5 w-3.5 text-slate-400"></i>
+                  Konabari, Gazipur
+                </span>
+              </div>
+            </div>
+
+            <!-- DEUS -->
+            <div class="reveal group bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200 hover:border-blue-300 p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+              <div>
+                <div class="flex items-start gap-4 mb-4">
+                  <div class="w-16 h-16 rounded-xl bg-white border border-slate-200 p-2 flex items-center justify-center shrink-0 shadow-sm">
+                    <img src="./logos/deus.png" alt="Dhaka Engineering University School logo" class="w-full h-full object-contain" />
+                  </div>
+                  <div class="flex-1">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold mb-2 bg-blue-50 text-blue-700 border border-blue-100">
+                      Science Group
+                    </span>
+                    <h3 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-700 transition-colors">
+                      Secondary School Certificate (SSC) — Science
+                    </h3>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 text-sm font-semibold text-blue-700 mb-3">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 shrink-0"></i>
+                  <span>Dhaka Engineering University School</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Completed secondary schooling with strong focus on science and quantitative subjects.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs font-medium text-slate-500">
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="calendar" class="h-3.5 w-3.5 text-blue-600"></i>
+                  Secondary
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="map-pin" class="h-3.5 w-3.5 text-slate-400"></i>
+                  Gazipur, Bangladesh
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills Section -->
+      <section id="skills" class="py-24 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16 reveal">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-blue-100/70 text-blue-700 text-xs font-semibold uppercase tracking-wider mb-3">
+              Core Competencies
+            </span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+              Technical Skills
+            </h2>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+              A full-stack analytics toolkit spanning enterprise BI, automated ETL pipelines, statistical modeling, and custom web dashboards.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="reveal bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-sm hover:shadow-lg hover:border-blue-200 transition-all">
+              <div class="flex items-start gap-4 mb-5">
+                <div class="p-3 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white shadow-sm shrink-0">
+                  <i data-lucide="bar-chart-3" class="h-6 w-6"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-slate-900">BI &amp; Visualization</h3>
+                  <p class="text-sm text-slate-500 mt-0.5">Executive intelligence, KPI architecture &amp; geospatial reporting</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-blue-50 text-blue-800 border-blue-100">Power BI (DAX, Power Query, Data Modeling)</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-blue-50 text-blue-800 border-blue-100">Microsoft Excel (Advanced)</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-blue-50 text-blue-800 border-blue-100">Google Sheets</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-blue-50 text-blue-800 border-blue-100">Executive Dashboards</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-blue-50 text-blue-800 border-blue-100">KPI Design</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-blue-50 text-blue-800 border-blue-100">Geospatial / Map-Based Analytics</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-blue-50 text-blue-800 border-blue-100">Stakeholder Management</span>
+              </div>
+            </div>
+
+            <div class="reveal bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-sm hover:shadow-lg hover:border-blue-200 transition-all">
+              <div class="flex items-start gap-4 mb-5">
+                <div class="p-3 rounded-xl bg-gradient-to-br from-emerald-600 to-teal-600 text-white shadow-sm shrink-0">
+                  <i data-lucide="database" class="h-6 w-6"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-slate-900">Data, Databases &amp; ETL</h3>
+                  <p class="text-sm text-slate-500 mt-0.5">Automated pipelines, relational databases &amp; statistical programming</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-emerald-50 text-emerald-800 border-emerald-100">SQL</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-emerald-50 text-emerald-800 border-emerald-100">PostgreSQL</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-emerald-50 text-emerald-800 border-emerald-100">MySQL</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-emerald-50 text-emerald-800 border-emerald-100">ETL Pipelines</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-emerald-50 text-emerald-800 border-emerald-100">Data Cleaning</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-emerald-50 text-emerald-800 border-emerald-100">Python (Pandas, NumPy, Automation)</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-emerald-50 text-emerald-800 border-emerald-100">R (Statistical Analysis, ggplot2)</span>
+              </div>
+            </div>
+
+            <div class="reveal bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-sm hover:shadow-lg hover:border-blue-200 transition-all">
+              <div class="flex items-start gap-4 mb-5">
+                <div class="p-3 rounded-xl bg-gradient-to-br from-purple-600 to-indigo-600 text-white shadow-sm shrink-0">
+                  <i data-lucide="brain-circuit" class="h-6 w-6"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-slate-900">Analytics &amp; Modeling</h3>
+                  <p class="text-sm text-slate-500 mt-0.5">Predictive modeling, commercial forecasting &amp; applied statistics</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-purple-50 text-purple-800 border-purple-100">Sales &amp; Target Forecasting</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-purple-50 text-purple-800 border-purple-100">Regression Analysis</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-purple-50 text-purple-800 border-purple-100">Cohort Analysis</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-purple-50 text-purple-800 border-purple-100">Churn Modeling</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-purple-50 text-purple-800 border-purple-100">Applied Statistics</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-purple-50 text-purple-800 border-purple-100">Machine Learning (Scikit-learn)</span>
+              </div>
+            </div>
+
+            <div class="reveal bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-sm hover:shadow-lg hover:border-blue-200 transition-all">
+              <div class="flex items-start gap-4 mb-5">
+                <div class="p-3 rounded-xl bg-gradient-to-br from-slate-700 to-slate-900 text-white shadow-sm shrink-0">
+                  <i data-lucide="code-2" class="h-6 w-6"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-slate-900">Web Dashboards &amp; Tools</h3>
+                  <p class="text-sm text-slate-500 mt-0.5">Custom interactive web analytics &amp; modern engineering workflow</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-slate-100 text-slate-800 border-slate-200">HTML &amp; CSS</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-slate-100 text-slate-800 border-slate-200">JavaScript</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-slate-100 text-slate-800 border-slate-200">TypeScript</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-slate-100 text-slate-800 border-slate-200">React</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-slate-100 text-slate-800 border-slate-200">Next.js</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-slate-100 text-slate-800 border-slate-200">Git / GitHub</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-slate-100 text-slate-800 border-slate-200">Jupyter Notebook</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-slate-100 text-slate-800 border-slate-200">VS Code</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-slate-100 text-slate-800 border-slate-200">Supabase</span>
+                <span class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border bg-slate-100 text-slate-800 border-slate-200">Firebase</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects Section -->
+      <section id="projects" class="py-24 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-12 reveal">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold uppercase tracking-wider mb-3">
+              Selected Work
+            </span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+              Featured Projects
+            </h2>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+              Enterprise BI dashboards, statistical research studies, and custom full-stack analytics platforms.
+            </p>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="flex flex-wrap justify-center gap-2.5 mb-12">
+            <button data-filter="All" class="filter-btn active px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">All</button>
+            <button data-filter="Power BI" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">Power BI</button>
+            <button data-filter="Data Science" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">Data Science</button>
+            <button data-filter="Web & Analytics" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">Web &amp; Analytics</button>
+          </div>
+
+          <!-- Projects Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+            <!-- Project 1 -->
+            <article data-category="Power BI" class="project-card reveal group bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-xl hover:border-blue-300 overflow-hidden flex flex-col transition-all duration-300">
+              <div class="relative h-48 overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" alt="Aarong Retail Visitor-wise Sales Analysis" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-xs font-semibold">2025</span>
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-slate-800 text-xs font-semibold flex items-center gap-1.5 shadow-sm">
+                  <i data-lucide="bar-chart-3" class="h-3.5 w-3.5"></i> Power BI
+                </span>
+              </div>
+              <div class="p-6 flex flex-col flex-grow justify-between">
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900 leading-snug mb-2.5 group-hover:text-blue-700 transition-colors">Aarong Retail Visitor-wise Sales Analysis</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed mb-5">Designed a retail analytics dashboard examining visitor-wise sales trends, store-level performance, and customer conversion patterns to support merchandising and operational decisions.</p>
+                </div>
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-5">
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Power BI</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Power Query</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">DAX</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Retail Analytics</span>
+                  </div>
+                  <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                    <a href="https://github.com/mhnayeem001" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-800">
+                      GitHub Repository <i data-lucide="external-link" class="h-4 w-4"></i>
+                    </a>
+                    <a href="https://github.com/mhnayeem001" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="p-2 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100">
+                      <i data-lucide="github" class="h-4 w-4"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article data-category="Power BI" class="project-card reveal group bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-xl hover:border-blue-300 overflow-hidden flex flex-col transition-all duration-300">
+              <div class="relative h-48 overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Sales Performance Dashboard" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-xs font-semibold">2025</span>
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-slate-800 text-xs font-semibold flex items-center gap-1.5 shadow-sm">
+                  <i data-lucide="bar-chart-3" class="h-3.5 w-3.5"></i> Power BI
+                </span>
+              </div>
+              <div class="p-6 flex flex-col flex-grow justify-between">
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900 leading-snug mb-2.5 group-hover:text-blue-700 transition-colors">Sales Performance Dashboard — AdventureWorksDW2022</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed mb-5">Built an interactive sales performance dashboard on the AdventureWorks data warehouse to evaluate revenue KPIs, product-category performance, and regional comparisons.</p>
+                </div>
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-5">
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Power BI</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Star Schema</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">DAX</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">KPI Tracking</span>
+                  </div>
+                  <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                    <a href="https://github.com/mhnayeem001/Power-BI-Sales-Dashboard-Project" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-800">
+                      GitHub Repository <i data-lucide="external-link" class="h-4 w-4"></i>
+                    </a>
+                    <a href="https://github.com/mhnayeem001/Power-BI-Sales-Dashboard-Project" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="p-2 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100">
+                      <i data-lucide="github" class="h-4 w-4"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article data-category="Power BI" class="project-card reveal group bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-xl hover:border-blue-300 overflow-hidden flex flex-col transition-all duration-300">
+              <div class="relative h-48 overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Crime Data Analysis of Bangladesh" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-xs font-semibold">2025</span>
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-slate-800 text-xs font-semibold flex items-center gap-1.5 shadow-sm">
+                  <i data-lucide="bar-chart-3" class="h-3.5 w-3.5"></i> Power BI
+                </span>
+              </div>
+              <div class="p-6 flex flex-col flex-grow justify-between">
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900 leading-snug mb-2.5 group-hover:text-blue-700 transition-colors">Crime Data Analysis of Bangladesh (2009–2025)</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed mb-5">Analyzed multi-year national crime datasets spanning 2009–2025, visualizing regional distributions, historical trends, and category patterns for evidence-based insight.</p>
+                </div>
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-5">
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Power BI</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Trend Analysis</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Regional Visualization</span>
+                  </div>
+                  <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                    <a href="https://github.com/mhnayeem001" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-800">
+                      GitHub Repository <i data-lucide="external-link" class="h-4 w-4"></i>
+                    </a>
+                    <a href="https://github.com/mhnayeem001" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="p-2 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100">
+                      <i data-lucide="github" class="h-4 w-4"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article data-category="Power BI" class="project-card reveal group bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-xl hover:border-blue-300 overflow-hidden flex flex-col transition-all duration-300">
+              <div class="relative h-48 overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Global Development Indicators World Bank Data" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-xs font-semibold">2025</span>
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-slate-800 text-xs font-semibold flex items-center gap-1.5 shadow-sm">
+                  <i data-lucide="bar-chart-3" class="h-3.5 w-3.5"></i> Power BI
+                </span>
+              </div>
+              <div class="p-6 flex flex-col flex-grow justify-between">
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900 leading-snug mb-2.5 group-hover:text-blue-700 transition-colors">Global Development Indicators — World Bank Data</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed mb-5">Evaluated World Bank macroeconomic indicators including GDP, population, and income levels to build global trend dashboards supporting policy and market research.</p>
+                </div>
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-5">
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Power BI</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Macroeconomic Analytics</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">DAX</span>
+                  </div>
+                  <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                    <a href="https://github.com/mhnayeem001/Power-BI-World-Bank-Data-Analysis" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-800">
+                      GitHub Repository <i data-lucide="external-link" class="h-4 w-4"></i>
+                    </a>
+                    <a href="https://github.com/mhnayeem001/Power-BI-World-Bank-Data-Analysis" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="p-2 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100">
+                      <i data-lucide="github" class="h-4 w-4"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article data-category="Data Science" class="project-card reveal group bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-xl hover:border-blue-300 overflow-hidden flex flex-col transition-all duration-300">
+              <div class="relative h-48 overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80" alt="Stroke Prediction & Correlation Analysis Using R" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-xs font-semibold">2024</span>
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-slate-800 text-xs font-semibold flex items-center gap-1.5 shadow-sm">
+                  <i data-lucide="database" class="h-3.5 w-3.5"></i> Data Science
+                </span>
+              </div>
+              <div class="p-6 flex flex-col flex-grow justify-between">
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900 leading-snug mb-2.5 group-hover:text-blue-700 transition-colors">Stroke Prediction &amp; Correlation Analysis Using R</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed mb-5">Conducted statistical modeling, correlation analysis, and hypothesis testing in R to assess stroke risk factors and communicate clinical relationships visually.</p>
+                </div>
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-5">
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">R</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">ggplot2</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">ggcorrplot</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Hypothesis Testing</span>
+                  </div>
+                  <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                    <a href="https://github.com/mhnayeem001/Data-Science" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-800">
+                      GitHub Repository <i data-lucide="external-link" class="h-4 w-4"></i>
+                    </a>
+                    <a href="https://github.com/mhnayeem001/Data-Science" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="p-2 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100">
+                      <i data-lucide="github" class="h-4 w-4"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 6 -->
+            <article data-category="Web & Analytics" class="project-card reveal group bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-xl hover:border-blue-300 overflow-hidden flex flex-col transition-all duration-300">
+              <div class="relative h-48 overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1615461066841-6116e61058f4?auto=format&fit=crop&w=800&q=80" alt="BloodBridge-BD Platform" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-xs font-semibold">2026</span>
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-slate-800 text-xs font-semibold flex items-center gap-1.5 shadow-sm">
+                  <i data-lucide="code-2" class="h-3.5 w-3.5"></i> Web &amp; Analytics
+                </span>
+              </div>
+              <div class="p-6 flex flex-col flex-grow justify-between">
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900 leading-snug mb-2.5 group-hover:text-blue-700 transition-colors">BloodBridge-BD — 64-District Donor &amp; Analytics Platform</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed mb-5">Engineered a voluntary blood donation and discovery web platform covering all 64 districts of Bangladesh, complete with multi-criteria donor search, verification workflows, and an interactive admin analytics dashboard.</p>
+                </div>
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-5">
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">React</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">TypeScript</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Recharts</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Firebase</span>
+                  </div>
+                  <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg">
+                      <i data-lucide="lock" class="h-3.5 w-3.5"></i> Private Repository
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 7 -->
+            <article data-category="Web & Analytics" class="project-card reveal group bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-xl hover:border-blue-300 overflow-hidden flex flex-col transition-all duration-300">
+              <div class="relative h-48 overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=800&q=80" alt="Human Atlas Bangla Edition" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-xs font-semibold">2026</span>
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-slate-800 text-xs font-semibold flex items-center gap-1.5 shadow-sm">
+                  <i data-lucide="code-2" class="h-3.5 w-3.5"></i> Web &amp; Analytics
+                </span>
+              </div>
+              <div class="p-6 flex flex-col flex-grow justify-between">
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900 leading-snug mb-2.5 group-hover:text-blue-700 transition-colors">Human Atlas (Bangla Edition) — 3D Interactive Explorer</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed mb-5">Built an interactive 3D human anatomy explorer featuring 2,234 individually selectable meshes across 15 anatomical systems with Bengali descriptions and smooth web controls.</p>
+                </div>
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-5">
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">React</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">TypeScript</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Three.js</span>
+                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-700">Python</span>
+                  </div>
+                  <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg">
+                      <i data-lucide="lock" class="h-3.5 w-3.5"></i> Private Repository
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="text-center mt-14">
+            <a
+              href="https://github.com/mhnayeem001?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 bg-slate-900 hover:bg-blue-700 text-white px-7 py-3.5 rounded-xl shadow-md hover:shadow-lg transition-all font-semibold text-sm"
+            >
+              <i data-lucide="github" class="h-4 w-4"></i>
+              Explore All Repositories on GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Publications, Awards & Career Highlights Section -->
+      <section id="publications" class="py-24 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16 reveal">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-blue-100/70 text-blue-700 text-xs font-semibold uppercase tracking-wider mb-3">
+              Research, Recognition &amp; Milestones
+            </span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+              Publications, Awards &amp; Highlights
+            </h2>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+              Academic publications, verified credentials, national awards, and key enterprise milestones.
+            </p>
+          </div>
+
+          <!-- Honors & Awards -->
+          <div class="mb-16">
+            <h3 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2.5">
+              <span class="p-2 rounded-lg bg-amber-500 text-white">
+                <i data-lucide="award" class="h-5 w-5"></i>
+              </span>
+              Honors &amp; Awards
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <!-- BIIN -->
+              <div class="reveal bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-amber-300 hover:shadow-md transition-all flex items-start gap-4">
+                <div class="w-14 h-14 rounded-xl bg-white border border-slate-200 p-2 flex items-center justify-center shrink-0">
+                  <img src="./logos/sokrio.jpeg" alt="Sokrio Technologies logo" class="w-full h-full object-contain" />
+                </div>
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 mb-1.5">2025</span>
+                  <h4 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-1">Bangladesh Innovation Awards (BIIN) — Champion</h4>
+                  <p class="text-xs font-semibold text-blue-700 mb-1.5">Sokrio DMS • Sokrio Technologies Ltd.</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">Part of the Sokrio Technologies team recognized as Champion in Business Solution (Sokrio DMS) by the Bangladesh ICT &amp; Innovation Network (BIIN).</p>
+                </div>
+              </div>
+
+              <!-- Dean's List -->
+              <div class="reveal bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-amber-300 hover:shadow-md transition-all flex items-start gap-4">
+                <div class="w-14 h-14 rounded-xl bg-white border border-slate-200 p-2 flex items-center justify-center shrink-0">
+                  <img src="./logos/aiub.png" alt="AIUB logo" class="w-full h-full object-contain" />
+                </div>
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 mb-1.5">2023, 2024</span>
+                  <h4 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-1">Dean's List Honor Award</h4>
+                  <p class="text-xs font-semibold text-blue-700 mb-1.5">American International University-Bangladesh (AIUB)</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">Recognized for sustained academic excellence in B.Sc. Computer Science &amp; Engineering with a CGPA of 3.78 / 4.00.</p>
+                </div>
+              </div>
+
+              <!-- GYA -->
+              <div class="reveal bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-amber-300 hover:shadow-md transition-all flex items-start gap-4">
+                <div class="w-14 h-14 rounded-xl bg-amber-50 border border-amber-200 p-2 flex items-center justify-center shrink-0">
+                  <i data-lucide="trophy" class="h-6 w-6 text-amber-600"></i>
+                </div>
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 mb-1.5">2020</span>
+                  <h4 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-1">GYA Youth Leadership Award</h4>
+                  <p class="text-xs font-semibold text-blue-700 mb-1.5">Global Youth Alliance (GYA)</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">Earned leadership recognition for community contributions, youth engagement, and organizational impact.</p>
+                </div>
+              </div>
+
+              <!-- Science Olympiad -->
+              <div class="reveal bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-amber-300 hover:shadow-md transition-all flex items-start gap-4">
+                <div class="w-14 h-14 rounded-xl bg-amber-50 border border-amber-200 p-2 flex items-center justify-center shrink-0">
+                  <i data-lucide="trophy" class="h-6 w-6 text-amber-600"></i>
+                </div>
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 mb-1.5">2018</span>
+                  <h4 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-1">National Science Olympiad Award</h4>
+                  <p class="text-xs font-semibold text-blue-700 mb-1.5">National Science Competition</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">Ranked 5th place nationally in the National Science Olympiad competition.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Career & Award Highlights Photo Gallery -->
+          <div class="mb-16">
+            <h3 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2.5">
+              <span class="p-2 rounded-lg bg-indigo-600 text-white">
+                <i data-lucide="camera" class="h-5 w-5"></i>
+              </span>
+              Career &amp; Award Highlights
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div
+                class="milestone-card reveal group cursor-pointer bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:border-blue-300 transition-all flex flex-col"
+                data-image="./images/biin-champion-sokrio.jpeg"
+                data-title="BIIN Bangladesh Innovation Award — Champion"
+                data-subtitle="Sokrio DMS • Sokrio Technologies Ltd."
+                data-caption="Celebrating the Champion trophy in Business Solution for Sokrio DMS at the Bangladesh ICT & Innovation Network (BIIN) Awards."
+              >
+                <div class="relative h-64 overflow-hidden bg-slate-100">
+                  <img src="./images/biin-champion-sokrio.jpeg" alt="BIIN Bangladesh Innovation Award Champion" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-xs font-semibold">Award</span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col">
+                  <h4 class="text-base font-bold text-slate-900 group-hover:text-blue-700 transition-colors mb-1">BIIN Bangladesh Innovation Award — Champion</h4>
+                  <p class="text-xs font-semibold text-blue-700 mb-2">Sokrio DMS • Sokrio Technologies Ltd.</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">Celebrating the Champion trophy in Business Solution for Sokrio DMS at the Bangladesh ICT &amp; Innovation Network (BIIN) Awards.</p>
+                </div>
+              </div>
+
+              <div
+                class="milestone-card reveal group cursor-pointer bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:border-blue-300 transition-all flex flex-col"
+                data-image="./images/client-meeting-mariners.jpeg"
+                data-title="Enterprise Client Engagement — Mariners Group"
+                data-subtitle="Stakeholder Management • Sokrio Technologies Ltd."
+                data-caption="Strategic client meeting and partnership session with Mariners Group leadership, driving data-backed commercial analytics."
+              >
+                <div class="relative h-64 overflow-hidden bg-slate-100">
+                  <img src="./images/client-meeting-mariners.jpeg" alt="Client meeting with Mariners Group" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-xs font-semibold">Client Meeting</span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col">
+                  <h4 class="text-base font-bold text-slate-900 group-hover:text-blue-700 transition-colors mb-1">Enterprise Client Engagement — Mariners Group</h4>
+                  <p class="text-xs font-semibold text-blue-700 mb-2">Stakeholder Management • Sokrio Technologies Ltd.</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">Strategic client meeting and partnership session with Mariners Group leadership, driving data-backed commercial analytics.</p>
+                </div>
+              </div>
+
+              <div
+                class="milestone-card reveal group cursor-pointer bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:border-blue-300 transition-all flex flex-col"
+                data-image="./images/graduation-thesis-aiub.jpeg"
+                data-title="B.Sc. Thesis Defense & Graduation"
+                data-subtitle="American International University-Bangladesh (AIUB)"
+                data-caption="Completed undergraduate CSE thesis on automated code review & recommendation systems (CRRM Model) with CGPA 3.78."
+              >
+                <div class="relative h-64 overflow-hidden bg-slate-100">
+                  <img src="./images/graduation-thesis-aiub.jpeg" alt="B.Sc. Thesis Defense and Graduation at AIUB" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-xs font-semibold">Academic Milestone</span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col">
+                  <h4 class="text-base font-bold text-slate-900 group-hover:text-blue-700 transition-colors mb-1">B.Sc. Thesis Defense &amp; Graduation</h4>
+                  <p class="text-xs font-semibold text-blue-700 mb-2">American International University-Bangladesh (AIUB)</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">Completed undergraduate CSE thesis on automated code review &amp; recommendation systems (CRRM Model) with CGPA 3.78.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Publications & Certifications -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <!-- Publications -->
+            <div>
+              <h3 class="text-xl font-bold text-slate-900 mb-5 flex items-center gap-2.5">
+                <span class="p-2 rounded-lg bg-blue-600 text-white">
+                  <i data-lucide="book-open" class="h-5 w-5"></i>
+                </span>
+                Publications
+              </h3>
+              <div class="space-y-4">
+                <div class="reveal bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-blue-300 hover:shadow-md transition-all">
+                  <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-100 mb-2.5">Book Chapter — First Author (2027)</span>
+                  <h4 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-2">Sustaining Intelligent Societies Through Renewable Energy Sources for AI Development</h4>
+                  <p class="text-sm font-medium text-slate-700 mb-1">IGI Global Scientific Publishing, pp. 67–108</p>
+                  <p class="text-xs text-slate-500">M. H. Nayeem, M. S. Kabir, S. M. Rohan, A. Imtiaz</p>
+                </div>
+
+                <div class="reveal bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-blue-300 hover:shadow-md transition-all">
+                  <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-100 mb-2.5">Journal Article — 3rd Author (2024)</span>
+                  <h4 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-2">Streamlining Dhaka's Daily Journey: The E-Ticketing Revolution</h4>
+                  <p class="text-sm font-medium text-slate-700 mb-1">Journal of Reproducible Research, Vol. 2, Issue 2 • Cited by 1</p>
+                  <p class="text-xs text-slate-500">Co-authored research publication</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certifications -->
+            <div>
+              <h3 class="text-xl font-bold text-slate-900 mb-5 flex items-center gap-2.5">
+                <span class="p-2 rounded-lg bg-emerald-600 text-white">
+                  <i data-lucide="badge-check" class="h-5 w-5"></i>
+                </span>
+                Verified Certifications
+              </h3>
+              <div class="space-y-4">
+                <div class="reveal bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-emerald-300 hover:shadow-md transition-all">
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-100">HarvardX (edX)</span>
+                    <span class="text-xs font-medium text-slate-500">Feb 2026</span>
+                  </div>
+                  <h4 class="text-base sm:text-lg font-bold text-slate-900 mb-2">Exercising Leadership: Foundational Principles</h4>
+                  <p class="text-xs font-mono text-slate-500 mb-3 break-all">Credential ID: 1af1f43019b3454581d76163cc796284</p>
+                  <a href="https://courses.edx.org/certificates/1af1f43019b3454581d76163cc796284" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-800">
+                    Verify Certificate <i data-lucide="external-link" class="h-4 w-4"></i>
+                  </a>
+                </div>
+
+                <div class="reveal bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-emerald-300 hover:shadow-md transition-all">
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-100">DavidsonX (edX)</span>
+                    <span class="text-xs font-medium text-slate-500">Jun 2025</span>
+                  </div>
+                  <h4 class="text-base sm:text-lg font-bold text-slate-900 mb-2">Analyzing and Visualizing Data with Power BI</h4>
+                  <p class="text-xs font-mono text-slate-500 mb-3 break-all">Credential ID: 24781793b41e47789ba2ffeabedd07c9</p>
+                  <a href="https://courses.edx.org/certificates/24781793b41e47789ba2ffeabedd07c9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-800">
+                    Verify Certificate <i data-lucide="external-link" class="h-4 w-4"></i>
+                  </a>
+                </div>
+
+                <div class="reveal bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-emerald-300 hover:shadow-md transition-all">
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-100">edX Verified</span>
+                    <span class="text-xs font-medium text-slate-500">May 2025</span>
+                  </div>
+                  <h4 class="text-base sm:text-lg font-bold text-slate-900 mb-2">Data Analytics Basics for Everyone</h4>
+                  <p class="text-xs font-mono text-slate-500 mb-3 break-all">Credential ID: a49c4830ab9545ea8721455829b5e9a1</p>
+                  <a href="https://courses.edx.org/certificates/a49c4830ab9545ea8721455829b5e9a1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-800">
+                    Verify Certificate <i data-lucide="external-link" class="h-4 w-4"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-24 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16 reveal">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold uppercase tracking-wider mb-3">
+              Get In Touch
+            </span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+              Let's Build Data-Driven Solutions
+            </h2>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+              Have an enterprise dashboard, geospatial analysis, or analytics project in mind? Let's discuss how we can turn your data into clear decisions.
+            </p>
+          </div>
+
+          <div class="grid gap-10 lg:grid-cols-12 items-start">
+            <!-- Direct Contact -->
+            <div class="lg:col-span-5 space-y-6 reveal">
+              <div class="border border-slate-200 shadow-sm rounded-2xl p-6 bg-white">
+                <h3 class="text-lg font-bold text-slate-900 mb-5">Direct Contact</h3>
+                <div class="space-y-5">
+                  <a href="mailto:mhnayem01@gmail.com" class="flex items-start gap-4 group">
+                    <div class="p-2.5 rounded-xl bg-blue-50 text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                      <i data-lucide="mail" class="h-5 w-5"></i>
+                    </div>
+                    <div>
+                      <h4 class="text-sm font-semibold text-slate-900">Email</h4>
+                      <p class="text-sm text-slate-600 group-hover:text-blue-700 transition-colors">mhnayem01@gmail.com</p>
+                    </div>
+                  </a>
+
+                  <a href="tel:+8801638001725" class="flex items-start gap-4 group">
+                    <div class="p-2.5 rounded-xl bg-blue-50 text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                      <i data-lucide="phone" class="h-5 w-5"></i>
+                    </div>
+                    <div>
+                      <h4 class="text-sm font-semibold text-slate-900">Phone</h4>
+                      <p class="text-sm text-slate-600 group-hover:text-blue-700 transition-colors">+880 1638-001725</p>
+                    </div>
+                  </a>
+
+                  <div class="flex items-start gap-4">
+                    <div class="p-2.5 rounded-xl bg-blue-50 text-blue-600">
+                      <i data-lucide="map-pin" class="h-5 w-5"></i>
+                    </div>
+                    <div>
+                      <h4 class="text-sm font-semibold text-slate-900">Location</h4>
+                      <p class="text-sm text-slate-600">Kuril, Dhaka, Bangladesh (Available Globally / Remote)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="border border-slate-200 shadow-sm rounded-2xl p-6 bg-slate-50/70">
+                <h3 class="text-lg font-bold text-slate-900 mb-3">Professional Profiles</h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Connect with me on LinkedIn or explore my open-source BI dashboards and statistical modeling repositories on GitHub.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                  <a href="https://www.linkedin.com/in/mahadihasannayeem/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium border border-slate-300 bg-white text-slate-700 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-300 transition-colors">
+                    <i data-lucide="linkedin" class="h-4 w-4"></i> LinkedIn
+                  </a>
+                  <a href="https://github.com/mhnayeem001" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors">
+                    <i data-lucide="github" class="h-4 w-4"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Inquiry Form -->
+            <div class="lg:col-span-7 reveal">
+              <div class="border border-slate-200 shadow-md rounded-2xl p-6 sm:p-8 bg-white">
+                <h3 class="text-xl font-bold text-slate-900 mb-6">Send a Message</h3>
+                <form id="contact-form" class="space-y-5">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="contact-name" class="block text-sm font-medium text-slate-700 mb-1.5">Your Name</label>
+                      <input id="contact-name" type="text" required placeholder="Your full name" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                    </div>
+                    <div>
+                      <label for="contact-email" class="block text-sm font-medium text-slate-700 mb-1.5">Work Email</label>
+                      <input id="contact-email" type="email" required placeholder="name@company.com" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="block text-sm font-medium text-slate-700 mb-2">Area of Focus</label>
+                    <div class="grid grid-cols-2 gap-2.5">
+                      <button type="button" data-focus="BI & Dashboards" class="focus-btn flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium border bg-slate-900 text-white border-slate-900 transition-colors">
+                        <i data-lucide="bar-chart-3" class="h-4 w-4"></i> BI &amp; Dashboards
+                      </button>
+                      <button type="button" data-focus="ETL & Automation" class="focus-btn flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium border bg-white text-slate-700 border-slate-200 hover:bg-slate-50 transition-colors">
+                        <i data-lucide="database" class="h-4 w-4"></i> ETL &amp; Automation
+                      </button>
+                      <button type="button" data-focus="Custom Web Analytics" class="focus-btn flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium border bg-white text-slate-700 border-slate-200 hover:bg-slate-50 transition-colors">
+                        <i data-lucide="code-2" class="h-4 w-4"></i> Custom Web Analytics
+                      </button>
+                      <button type="button" data-focus="Advisory / Other" class="focus-btn flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium border bg-white text-slate-700 border-slate-200 hover:bg-slate-50 transition-colors">
+                        Advisory / Other
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="contact-timeline" class="block text-sm font-medium text-slate-700 mb-1.5">Timeline (Optional)</label>
+                      <input id="contact-timeline" type="text" placeholder="e.g., 2–4 weeks" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                    </div>
+                    <div>
+                      <label for="contact-budget" class="block text-sm font-medium text-slate-700 mb-1.5">Budget Range (Optional)</label>
+                      <input id="contact-budget" type="text" placeholder="e.g., $1,000 – $2,500" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="contact-message" class="block text-sm font-medium text-slate-700 mb-1.5">Project Details</label>
+                    <textarea id="contact-message" rows="5" required placeholder="Tell me about your data goals, KPIs, or dashboard requirements..." class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"></textarea>
+                  </div>
+
+                  <button type="submit" class="w-full h-11 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-semibold rounded-xl shadow-md transition-all">
+                    <i data-lucide="send" class="h-4 w-4"></i>
+                    Send Inquiry
+                  </button>
+                  <p id="form-feedback" class="hidden"></p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white py-14 border-t border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+          <div class="md:col-span-2">
+            <div class="flex items-center gap-2.5 mb-4">
+              <span class="h-9 w-9 rounded-lg bg-gradient-to-br from-blue-600 to-indigo-600 text-white font-bold text-sm flex items-center justify-center">MN</span>
+              <h3 class="text-xl font-bold tracking-tight">Md. Mahadi Hasan Nayeem</h3>
+            </div>
+            <p class="text-slate-400 text-sm leading-relaxed max-w-md mb-5">
+              Executive, Analytics &amp; Insights at Sokrio Technologies Ltd. M.Sc. candidate in Applied Statistics &amp; Data Science at Jahangirnagar University. Turning enterprise data into strategic decisions.
+            </p>
+            <div class="flex items-center gap-3">
+              <a href="https://www.linkedin.com/in/mahadihasannayeem/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:border-blue-500 transition-colors">
+                <i data-lucide="linkedin" class="h-4 w-4"></i>
+              </a>
+              <a href="https://github.com/mhnayeem001" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:border-blue-500 transition-colors">
+                <i data-lucide="github" class="h-4 w-4"></i>
+              </a>
+              <a href="mailto:mhnayem01@gmail.com" aria-label="Email" class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:border-blue-500 transition-colors">
+                <i data-lucide="mail" class="h-4 w-4"></i>
+              </a>
+              <a href="tel:+8801638001725" aria-label="Phone" class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:border-blue-500 transition-colors">
+                <i data-lucide="phone" class="h-4 w-4"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-sm font-semibold uppercase tracking-wider text-slate-300 mb-4">Navigation</h4>
+            <ul class="space-y-2.5 text-sm">
+              <li><a href="#about" class="text-slate-400 hover:text-white transition-colors">About</a></li>
+              <li><a href="#experience" class="text-slate-400 hover:text-white transition-colors">Experience</a></li>
+              <li><a href="#education" class="text-slate-400 hover:text-white transition-colors">Education</a></li>
+              <li><a href="#skills" class="text-slate-400 hover:text-white transition-colors">Skills</a></li>
+              <li><a href="#projects" class="text-slate-400 hover:text-white transition-colors">Projects</a></li>
+              <li><a href="#publications" class="text-slate-400 hover:text-white transition-colors">Credentials</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-sm font-semibold uppercase tracking-wider text-slate-300 mb-4">Core Expertise</h4>
+            <ul class="space-y-2.5 text-sm text-slate-400">
+              <li>Power BI &amp; Executive Dashboards</li>
+              <li>Geospatial / Map-Based Analytics</li>
+              <li>SQL, Python &amp; ETL Automation</li>
+              <li>Forecasting &amp; Applied Statistics</li>
+              <li>Custom Web Analytics (React/Next.js)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-slate-800/80 mt-10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>© 2026 Md. Mahadi Hasan Nayeem. All rights reserved.</p>
+          <p>Kuril, Dhaka, Bangladesh</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div
+      id="lightbox-modal"
+      class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm items-center justify-center p-4"
+    >
+      <div class="relative max-w-3xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl">
+        <button
+          id="lightbox-close"
+          aria-label="Close preview"
+          class="absolute top-3 right-3 z-10 p-2 rounded-full bg-slate-900/75 text-white hover:bg-slate-900 transition-colors"
+        >
+          <i data-lucide="x" class="h-5 w-5"></i>
+        </button>
+        <div class="bg-slate-900 max-h-[70vh] flex items-center justify-center overflow-hidden">
+          <img id="lightbox-img" src="" alt="" class="max-h-[70vh] w-auto object-contain" />
+        </div>
+        <div class="p-5">
+          <h4 id="lightbox-title" class="text-lg font-bold text-slate-900"></h4>
+          <p id="lightbox-subtitle" class="text-xs font-semibold text-blue-700 mb-1.5"></p>
+          <p id="lightbox-caption" class="text-sm text-slate-600"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
